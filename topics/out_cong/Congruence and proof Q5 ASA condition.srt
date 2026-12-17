@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 5.
+
+2
+00:00:04,700 --> 00:00:14,255
+Read the question.
+
+3
+00:00:14,355 --> 00:00:20,655
+C = 180° − 50° − 60° = 70°, and F = 70°
+
+4
+00:00:20,755 --> 00:00:27,055
+BC lies between angles B and C
+
+5
+00:00:27,155 --> 00:00:33,455
+Two angles and the included side are equal
+
+6
+00:00:33,555 --> 00:00:39,855
+ASA: the triangles are congruent
+
+7
+00:00:39,955 --> 00:00:45,455
+Examiner tip: find the missing angle before choosing.
+

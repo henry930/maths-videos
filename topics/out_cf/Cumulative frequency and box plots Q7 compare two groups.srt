@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 7.
+
+2
+00:00:04,700 --> 00:00:13,000
+Read the question.
+
+3
+00:00:13,100 --> 00:00:19,400
+A: IQR = 63 − 41 = 22
+
+4
+00:00:19,500 --> 00:00:25,800
+B has the lower median (49 < 52)
+
+5
+00:00:25,900 --> 00:00:32,200
+B has the smaller IQR (14 < 22)
+
+6
+00:00:32,300 --> 00:00:38,600
+B: lower on average but more consistent
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: use both an average and a spread.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 5.
+
+2
+00:00:04,700 --> 00:00:13,221
+Read the question.
+
+3
+00:00:13,321 --> 00:00:19,621
+Angle ACB = 130° ÷ 2 = 65°
+
+4
+00:00:19,721 --> 00:00:26,021
+Angle at centre = 2 × angle at circumference
+
+5
+00:00:26,121 --> 00:00:32,421
+Angle ADB = 180° − 65° = 115°
+
+6
+00:00:32,521 --> 00:00:38,021
+Examiner tip: name the theorem for each angle.
+

@@ -1,0 +1,75 @@
+module,out_folder,topic,strand
+series,out_cts,Completing the Square,Algebra
+qf,out_qf,Quadratic Formula,Algebra
+fact,out_fact,Factorising Quadratics,Algebra
+ineq,out_ineq,Quadratic Inequalities,Algebra
+subj,out_subj,Changing the Subject,Algebra
+func,out_func,Functions,Algebra
+afrac,out_afrac,Algebraic Fractions,Algebra
+sim,out_sim,Simultaneous Equations,Algebra
+seq,out_seq,Sequences,Algebra
+line,out_line,Straight Line Graphs,Algebra
+exp,out_exp,Expanding and Algebraic Proof,Algebra
+trn,out_trn,Graph Transformations,Algebra
+iter,out_iter,Iteration,Algebra
+circeq,out_circeq,Equation of a Circle,Algebra
+rear,out_rear,Rearranging Formulae,Algebra
+area,out_area,Area and Gradient of Curves,Algebra
+qg,out_qg,Quadratic Graphs,Algebra
+gfn,out_gfn,Cubic Reciprocal and Exponential Graphs,Algebra
+ireg,out_ireg,Inequalities on Graphs,Algebra
+sq,out_sq,Simultaneous Equations with a Quadratic,Algebra
+afe,out_afe,Equations with Fractions,Algebra
+lin,out_lin,Linear Equations and Inequalities,Algebra
+sgr,out_sgr,Solving Equations Graphically,Algebra
+mid,out_mid,Midpoints and Length of a Line,Algebra
+eqm,out_eqm,Equations of Motion,Algebra
+feq,out_feq,Forming and Solving Equations,Algebra
+pyth,out_pyth,Pythagoras,Geometry and measures
+trig,out_trig,Trigonometry,Geometry and measures
+cosine,out_cos,Sine and Cosine Rules,Geometry and measures
+vec,out_vec,Vectors,Geometry and measures
+circ,out_circ,Arc Length and Sector Area,Geometry and measures
+vol,out_vol,Volume and Surface Area,Geometry and measures
+sim2,out_simil,Similar Shapes,Geometry and measures
+poly,out_poly,Angles in Polygons,Geometry and measures
+bear,out_bear,Bearings,Geometry and measures
+cth,out_cth,Circle Theorems,Geometry and measures
+exact,out_exact,Exact Trigonometric Values,Geometry and measures
+shp,out_shp,Transformations of Shapes,Geometry and measures
+cong,out_cong,Congruence and Proof,Geometry and measures
+d3,out_d3,3D Pythagoras and Trigonometry,Geometry and measures
+loci,out_loci,Loci and Constructions,Geometry and measures
+tg,out_tg,Trigonometric Graphs and Equations,Geometry and measures
+seg,out_seg,Area of a Segment,Geometry and measures
+cpd,out_cpd,Compound Shapes,Geometry and measures
+ang,out_ang,Angles in Parallel Lines and Triangles,Geometry and measures
+frs,out_frs,Cones Pyramids and Frustums,Geometry and measures
+prm,out_prm,Prisms and Surface Area,Geometry and measures
+ars,out_ars,Area of Basic Shapes,Geometry and measures
+surd,out_surd,Surds,Number
+ind,out_ind,Indices,Number
+std,out_std,Standard Form,Number
+bnd,out_bnd,Bounds,Number
+rec,out_rec,Recurring Decimals,Number
+frac,out_frac,Fractions,Number
+hcf,out_hcf,Factors HCF and LCM,Number
+rnd,out_rnd,Rounding and Estimation,Number
+prob,out_prob,Probability,Probability
+venn,out_venn,Venn Diagrams and Sets,Probability
+tree,out_tree,Tree Diagrams,Probability
+rel,out_rel,Relative Frequency and Expected Outcomes,Probability
+cnt,out_cnt,Sample Space and Counting,Probability
+pct,out_pct,Percentages,Ratio and proportion
+ratio,out_ratio,Ratio and Proportion,Ratio and proportion
+prop,out_prop,Direct and Inverse Proportion,Ratio and proportion
+cmp,out_cmp,Compound Measures,Ratio and proportion
+kin,out_kin,Speed-Time Graphs,Ratio and proportion
+unt,out_unt,Unit Conversions,Ratio and proportion
+mny,out_mny,Money Problems,Ratio and proportion
+stat,out_stat,Averages and Statistics,Statistics
+cf,out_cf,Cumulative Frequency and Box Plots,Statistics
+hist,out_hist,Histograms,Statistics
+scat,out_scat,Scatter Graphs,Statistics
+samp,out_samp,Sampling and Capture-Recapture,Statistics
+dgm,out_dgm,Statistical Diagrams,Statistics
