@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a fraction each side.
+
+2
+00:00:04,700 --> 00:00:13,000
+Solve x plus 1 over 2 equals x minus 2 over 3.
+
+3
+00:00:13,100 --> 00:00:19,400
+Cross-multiply: 3 times x plus 1 equals 2 times x minus 2.
+
+4
+00:00:19,500 --> 00:00:25,800
+Expand and collect.
+
+5
+00:00:25,900 --> 00:00:32,200
+x is minus 7.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: use brackets when you cross-multiply.
+

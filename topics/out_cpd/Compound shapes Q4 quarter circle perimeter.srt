@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a quarter circle.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the perimeter of a quarter circle with radius 8.
+
+3
+00:00:13,100 --> 00:00:19,400
+The two straight edges are 8 plus 8.
+
+4
+00:00:19,500 --> 00:00:25,800
+The arc is a quarter of 2 pi times 8, which is 12.57.
+
+5
+00:00:25,900 --> 00:00:32,200
+The total is 28.6 centimetres.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: include both straight radii.
+

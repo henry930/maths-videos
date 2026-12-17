@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Draw the boundary line first.
+
+2
+00:00:06,500 --> 00:00:12,800
+Solid line for or equal to; dashed for strict.
+
+3
+00:00:12,900 --> 00:00:19,200
+Test a point such as the origin.
+
+4
+00:00:19,300 --> 00:00:25,600
+With several inequalities, the region satisfies all of them.
+
+5
+00:00:25,700 --> 00:00:32,000
+Integer points are those with whole-number coordinates.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: test a point to choose the side.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Find the common denominator.
+
+2
+00:00:06,500 --> 00:00:12,800
+Multiply every term by it.
+
+3
+00:00:12,900 --> 00:00:19,200
+Solve what remains.
+
+4
+00:00:19,300 --> 00:00:25,600
+Check the answer in the original equation.
+
+5
+00:00:25,700 --> 00:00:32,000
+Reject values that make a denominator zero.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: multiply every term by the common denominator.
+

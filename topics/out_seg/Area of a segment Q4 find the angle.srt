@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, find an angle.
+
+2
+00:00:04,700 --> 00:00:13,000
+Sides 8 and 10, area 24. Find the acute angle between them.
+
+3
+00:00:13,100 --> 00:00:19,400
+24 equals half times 8 times 10 times sine C.
+
+4
+00:00:19,500 --> 00:00:25,800
+So sine C is 0.6.
+
+5
+00:00:25,900 --> 00:00:32,200
+Inverse sine gives 36.9 degrees.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: rearrange before using inverse sin.
+

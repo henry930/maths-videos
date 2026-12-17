@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a line and a circle.
+
+2
+00:00:04,700 --> 00:00:13,000
+Solve y equals x plus 1 and x squared plus y squared equals 25.
+
+3
+00:00:13,100 --> 00:00:19,400
+Substitute: 2 x squared plus 2 x minus 24 equals 0.
+
+4
+00:00:19,500 --> 00:00:25,800
+Divide by 2 and factorise.
+
+5
+00:00:25,900 --> 00:00:32,200
+x is minus 4 or 3.
+
+6
+00:00:32,300 --> 00:00:38,600
+The pairs are minus 4, minus 3 and 3, 4.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: check each pair in both equations.
+

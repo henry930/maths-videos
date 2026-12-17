@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a tangent.
+
+2
+00:00:04,700 --> 00:00:13,000
+How many times does the line meet the parabola?
+
+3
+00:00:13,100 --> 00:00:19,400
+Equate and rearrange.
+
+4
+00:00:19,500 --> 00:00:25,800
+It factorises to x minus 1 squared.
+
+5
+00:00:25,900 --> 00:00:32,200
+One solution means the line is a tangent.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: one repeated solution means a tangent.
+

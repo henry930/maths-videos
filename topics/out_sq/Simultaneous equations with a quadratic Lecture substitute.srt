@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Substitute the linear equation into the other.
+
+2
+00:00:06,500 --> 00:00:12,800
+Rearrange to a quadratic equal to zero.
+
+3
+00:00:12,900 --> 00:00:19,200
+Solve it.
+
+4
+00:00:19,300 --> 00:00:25,600
+Find each y using the linear equation.
+
+5
+00:00:25,700 --> 00:00:32,000
+Write the answers as pairs.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: pair each x with its own y.
+

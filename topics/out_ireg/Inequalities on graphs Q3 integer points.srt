@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now integer points.
+
+2
+00:00:04,700 --> 00:00:13,000
+List integer points with x and y at least 1 and x plus y at most 4.
+
+3
+00:00:13,100 --> 00:00:19,400
+For x equals 1: y is 1, 2 or 3.
+
+4
+00:00:19,500 --> 00:00:25,800
+For x equals 2: y is 1 or 2. For x equals 3: y is 1.
+
+5
+00:00:25,900 --> 00:00:32,200
+That is 6 points.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: work through one x-value at a time.
+

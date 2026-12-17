@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, another curve.
+
+2
+00:00:04,700 --> 00:00:13,000
+Solve y equals x squared minus 3 x and y equals x minus 3.
+
+3
+00:00:13,100 --> 00:00:19,400
+Equate and rearrange to zero.
+
+4
+00:00:19,500 --> 00:00:25,800
+Factorise: x is 1 or 3.
+
+5
+00:00:25,900 --> 00:00:32,200
+Using y equals x minus 3: the pairs are 1, minus 2 and 3, 0.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: use the linear equation for y.
+

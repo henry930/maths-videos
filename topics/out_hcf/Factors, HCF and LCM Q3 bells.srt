@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, a context.
+
+2
+00:00:04,700 --> 00:00:13,000
+Bells ring every 12 and 18 minutes. When do they ring together again?
+
+3
+00:00:13,100 --> 00:00:19,400
+Together again means the LCM.
+
+4
+00:00:19,500 --> 00:00:25,800
+The LCM of 12 and 18 is 36 minutes.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: 'together again' means LCM.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, letters underneath.
+
+2
+00:00:04,700 --> 00:00:13,000
+Solve 3 over x minus 1 equals 2 over x.
+
+3
+00:00:13,100 --> 00:00:19,400
+Cross-multiply: 3 x equals 2 times x minus 1.
+
+4
+00:00:19,500 --> 00:00:25,800
+Expand: 3 x equals 2 x minus 2.
+
+5
+00:00:25,900 --> 00:00:32,200
+So x is minus 2.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: check x does not make a denominator 0.
+

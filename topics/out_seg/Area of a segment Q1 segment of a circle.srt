@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a segment.
+
+2
+00:00:04,700 --> 00:00:13,000
+Radius 6, angle 60 degrees. Find the segment area.
+
+3
+00:00:13,100 --> 00:00:19,400
+Sector: 60 over 360 times pi times 36 is 18.85.
+
+4
+00:00:19,500 --> 00:00:25,800
+Triangle: half times 36 times sine 60 is 15.59.
+
+5
+00:00:25,900 --> 00:00:32,200
+Subtract.
+
+6
+00:00:32,300 --> 00:00:38,600
+The segment is 3.26 square centimetres.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: keep decimals, round at the end.
+

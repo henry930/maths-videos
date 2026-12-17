@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, counting.
+
+2
+00:00:04,700 --> 00:00:13,000
+4 tops, 3 trousers, 2 pairs of shoes. How many outfits?
+
+3
+00:00:13,100 --> 00:00:19,400
+Multiply the choices: 4 times 3 times 2.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 24 outfits.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: multiply, do not add.
+

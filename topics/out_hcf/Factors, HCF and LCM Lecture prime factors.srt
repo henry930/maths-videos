@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Every number is a product of primes.
+
+2
+00:00:06,500 --> 00:00:12,800
+The HCF uses the common primes, with the lowest powers.
+
+3
+00:00:12,900 --> 00:00:19,200
+The LCM uses all the primes, with the highest powers.
+
+4
+00:00:19,300 --> 00:00:25,600
+The product rule multiplies the number of choices.
+
+5
+00:00:25,700 --> 00:00:32,000
+Write prime factors in index form.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: HCF uses lowest powers, LCM highest.
+
