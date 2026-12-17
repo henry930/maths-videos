@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a circle locus.
+
+2
+00:00:04,700 --> 00:00:13,000
+A dog tied by a 5 metre lead. Find the area it can reach.
+
+3
+00:00:13,100 --> 00:00:19,400
+A fixed distance from a point is a circle.
+
+4
+00:00:19,500 --> 00:00:25,800
+Area is pi times 5 squared.
+
+5
+00:00:25,900 --> 00:00:32,200
+That is 78.5 square metres.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: lead length is the radius.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, an angle bisector.
+
+2
+00:00:04,700 --> 00:00:13,000
+Construct the points equidistant from two lines meeting at P.
+
+3
+00:00:13,100 --> 00:00:19,400
+Compasses on P: arcs cut both lines.
+
+4
+00:00:19,500 --> 00:00:25,800
+From each cut, draw arcs that cross.
+
+5
+00:00:25,900 --> 00:00:32,200
+Join P to the crossing: the angle bisector.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: keep the radius the same.
+

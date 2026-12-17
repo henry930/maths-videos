@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: find the equation.
+
+2
+00:00:04,700 --> 00:00:13,000
+Roots minus 1 and 5, and y-intercept minus 10. Find the equation.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write y equals a, x plus 1, x minus 5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Put in 0, minus 10: a is 2.
+
+5
+00:00:25,900 --> 00:00:32,200
+Expand: 2 x squared minus 8 x minus 10.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: don't forget a.
+

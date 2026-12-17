@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: a region around a line.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the area within 2 metres of a 6 metre path.
+
+3
+00:00:13,100 --> 00:00:19,400
+A rectangle 6 by 4 has area 24.
+
+4
+00:00:19,500 --> 00:00:25,800
+The two ends make a circle of radius 2.
+
+5
+00:00:25,900 --> 00:00:32,200
+The total is 36.6 square metres.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: the rectangle is 4 wide.
+

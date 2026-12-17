@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+A quadratic graph is a parabola.
+
+2
+00:00:06,500 --> 00:00:12,800
+The roots come from solving y equals 0.
+
+3
+00:00:12,900 --> 00:00:19,200
+The y-intercept is the constant term.
+
+4
+00:00:19,300 --> 00:00:25,600
+The turning point is halfway between the roots.
+
+5
+00:00:25,700 --> 00:00:33,000
+Or complete the square: a x plus p all squared plus q has turning point minus p, q.
+
+6
+00:00:33,100 --> 00:00:38,600
+Examiner tip: substitute to find y.
+

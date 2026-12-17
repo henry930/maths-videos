@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+A locus is the set of points that obey a rule.
+
+2
+00:00:06,500 --> 00:00:13,800
+Equidistant from two points: the perpendicular bisector.
+
+3
+00:00:13,900 --> 00:00:20,200
+Equidistant from two lines: the angle bisector.
+
+4
+00:00:20,300 --> 00:00:27,600
+A fixed distance from a line: parallel lines with semicircle ends.
+
+5
+00:00:27,700 --> 00:00:34,000
+Always keep your construction arcs.
+
+6
+00:00:34,100 --> 00:00:39,600
+Examiner tip: never rub out your arcs.
+

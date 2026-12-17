@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, roots and turning point.
+
+2
+00:00:04,700 --> 00:00:13,000
+For y equals x squared minus 4 x plus 3, find the roots and turning point.
+
+3
+00:00:13,100 --> 00:00:19,400
+Factorise: x minus 1, x minus 3.
+
+4
+00:00:19,500 --> 00:00:25,800
+The roots are 1 and 3.
+
+5
+00:00:25,900 --> 00:00:32,200
+Halfway between them is x equals 2.
+
+6
+00:00:32,300 --> 00:00:38,600
+Then y is minus 1: the turning point is 2, minus 1.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: give both coordinates.
+

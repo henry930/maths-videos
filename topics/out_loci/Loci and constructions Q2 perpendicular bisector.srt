@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a construction.
+
+2
+00:00:04,700 --> 00:00:13,000
+Construct the points equidistant from A and B.
+
+3
+00:00:13,100 --> 00:00:19,400
+Compasses on A: draw arcs above and below.
+
+4
+00:00:19,500 --> 00:00:25,800
+Same radius from B, crossing the arcs.
+
+5
+00:00:25,900 --> 00:00:32,200
+Join the crossings: the perpendicular bisector.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: same radius for both arcs.
+

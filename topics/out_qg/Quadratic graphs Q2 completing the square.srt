@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now complete the square.
+
+2
+00:00:04,700 --> 00:00:13,000
+Write x squared plus 6 x plus 5 as x plus p squared plus q.
+
+3
+00:00:13,100 --> 00:00:19,400
+Half of 6 is 3, so x plus 3 squared, minus 9, plus 5.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is x plus 3 squared, minus 4.
+
+5
+00:00:25,900 --> 00:00:32,200
+The turning point is minus 3, minus 4.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: the sign of p flips.
+
