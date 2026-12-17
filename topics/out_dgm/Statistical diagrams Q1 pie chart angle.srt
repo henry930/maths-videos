@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a pie chart.
+
+2
+00:00:04,700 --> 00:00:13,000
+24 of 90 students walk. Find the pie chart angle.
+
+3
+00:00:13,100 --> 00:00:19,400
+24 over 90, times 360.
+
+4
+00:00:19,500 --> 00:00:25,800
+The angle is 96 degrees.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: angles in a pie chart add to 360°.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, slant height first.
+
+2
+00:00:04,700 --> 00:00:13,000
+A cone with radius 3 and slant height 5. Find its volume.
+
+3
+00:00:13,100 --> 00:00:19,400
+h squared is 25 minus 9, so h is 4.
+
+4
+00:00:19,500 --> 00:00:25,800
+Volume is a third of pi times 9 times 4.
+
+5
+00:00:25,900 --> 00:00:32,200
+That is 12 pi, or 37.7.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: find the vertical height first.
+

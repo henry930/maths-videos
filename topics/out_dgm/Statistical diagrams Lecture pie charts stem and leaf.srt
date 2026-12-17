@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Pie chart angle is frequency over total, times 360.
+
+2
+00:00:06,500 --> 00:00:12,800
+In a stem and leaf diagram, order the leaves and add a key.
+
+3
+00:00:12,900 --> 00:00:19,200
+The median is the middle value.
+
+4
+00:00:19,300 --> 00:00:25,600
+A frequency polygon is plotted at class midpoints.
+
+5
+00:00:25,700 --> 00:00:32,000
+Join the points with straight lines.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Check angles add to 360°.
+

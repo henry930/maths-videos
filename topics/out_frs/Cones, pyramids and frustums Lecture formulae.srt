@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+A pyramid is one third of base times height.
+
+2
+00:00:06,500 --> 00:00:12,800
+A cone is one third pi r squared h.
+
+3
+00:00:12,900 --> 00:00:19,200
+Curved surface area of a cone is pi r l.
+
+4
+00:00:19,300 --> 00:00:25,600
+Slant height comes from Pythagoras.
+
+5
+00:00:25,700 --> 00:00:32,000
+A frustum is a big cone minus a small cone.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Volume: one third of base × height.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a frustum.
+
+2
+00:00:04,700 --> 00:00:13,000
+A cone has a smaller cone removed from the top. Find the volume left.
+
+3
+00:00:13,100 --> 00:00:19,400
+The large cone is 144 pi.
+
+4
+00:00:19,500 --> 00:00:25,800
+The small cone is 16 pi over 3.
+
+5
+00:00:25,900 --> 00:00:32,200
+Subtract: 416 pi over 3.
+
+6
+00:00:32,300 --> 00:00:38,600
+That is 435.6 cubic centimetres.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: the small cone is similar: check the ratio.
+

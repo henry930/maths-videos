@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, stem and leaf.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the median, mode and range from the diagram.
+
+3
+00:00:13,100 --> 00:00:19,400
+There are 9 values, so the median is the 5th: 23.
+
+4
+00:00:19,500 --> 00:00:25,800
+The mode is 23.
+
+5
+00:00:25,900 --> 00:00:32,200
+The range is 35 minus 12, which is 23.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: read each leaf with its stem.
+

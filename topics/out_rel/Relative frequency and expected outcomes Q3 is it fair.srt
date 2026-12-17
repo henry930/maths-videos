@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, is it fair?
+
+2
+00:00:04,700 --> 00:00:13,000
+62 heads in 100 flips. Does that show bias?
+
+3
+00:00:13,100 --> 00:00:19,400
+The relative frequency is 0.62.
+
+4
+00:00:19,500 --> 00:00:25,800
+It may be chance: flip many more times.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: say more trials give a better estimate.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a pyramid.
+
+2
+00:00:04,700 --> 00:00:13,000
+A pyramid, 6 by 6 base, height 5. Find the volume.
+
+3
+00:00:13,100 --> 00:00:19,400
+The base area is 36.
+
+4
+00:00:19,500 --> 00:00:25,800
+A third of 36 times 5 is 60 cubic centimetres.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: height means vertical height.
+

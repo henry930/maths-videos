@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, which line?
+
+2
+00:00:04,700 --> 00:00:13,000
+Which line solves x squared minus 3 x minus 4 equals 0?
+
+3
+00:00:13,100 --> 00:00:19,400
+Start with the equation.
+
+4
+00:00:19,500 --> 00:00:25,800
+Rewrite with x squared minus 2 x minus 3 on the left.
+
+5
+00:00:25,900 --> 00:00:32,200
+The line is y equals x plus 1.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: rearrange to match the drawn curve.
+

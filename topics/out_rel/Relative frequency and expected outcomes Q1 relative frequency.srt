@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, relative frequency.
+
+2
+00:00:04,700 --> 00:00:13,000
+A spinner lands on 3 in 18 of 60 spins. Estimate P of 3.
+
+3
+00:00:13,100 --> 00:00:19,400
+18 divided by 60.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 0.3.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: use the number of trials, not the outcomes.
+

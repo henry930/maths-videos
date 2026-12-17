@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+The roots are where the curve meets y equals 0.
+
+2
+00:00:06,500 --> 00:00:12,800
+For f of x equals k, draw the line y equals k.
+
+3
+00:00:12,900 --> 00:00:19,200
+Where two graphs cross, read the x values.
+
+4
+00:00:19,300 --> 00:00:25,600
+Rearrange to find which line to draw.
+
+5
+00:00:25,700 --> 00:00:32,000
+Read the x values, not the y values.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Solutions are the x-values at the intersections.
+

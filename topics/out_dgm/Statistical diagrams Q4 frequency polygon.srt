@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a frequency polygon.
+
+2
+00:00:04,700 --> 00:00:13,000
+Classes 0 to 10, 10 to 20, 20 to 30; frequencies 4, 9, 5.
+
+3
+00:00:13,100 --> 00:00:19,400
+The midpoint of 0 to 10 is 5: point 5, 4.
+
+4
+00:00:19,500 --> 00:00:25,800
+The midpoint of 10 to 20 is 15: point 15, 9.
+
+5
+00:00:25,900 --> 00:00:32,200
+And 25, 5 for the last class.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: plot at midpoints, not class ends.
+
