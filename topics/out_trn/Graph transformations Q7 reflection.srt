@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 7.
+
+2
+00:00:04,700 --> 00:00:14,945
+Read the question.
+
+3
+00:00:15,045 --> 00:00:21,345
+y = −f(x) reflects in the x-axis: y changes sign
+
+4
+00:00:21,445 --> 00:00:27,745
+(4, −1) → (4, 1)
+
+5
+00:00:27,845 --> 00:00:34,145
+y = f(−x) reflects in the y-axis: x changes sign
+
+6
+00:00:34,245 --> 00:00:40,545
+(4, −1) → (−4, −1)
+
+7
+00:00:40,645 --> 00:00:46,145
+Examiner tip: state which axis for each reflection.
+

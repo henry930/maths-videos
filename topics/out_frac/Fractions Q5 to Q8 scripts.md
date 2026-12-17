@@ -54,7 +54,7 @@ Mark allocations are illustrative.
 
 - Question 8.
 - A tank is 2 over 5 full. After adding 21 litres it is 3 over 4 full. Find the capacity of the tank.
-- Extra fraction equals 3 over 4 minus 2 over 5 equals 15 over 20 minus 8 over 20 equals 7 over 20
+- Extra equals 3 over 4 minus 2 over 5 equals 15 over 20 minus 8 over 20 equals 7 over 20
 - 7 over 20 of capacity equals 21 litres
 - 1 over 20 equals 3 litres
 - Capacity equals 20 times 3 equals 60 litres

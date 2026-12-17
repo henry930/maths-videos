@@ -40,7 +40,7 @@ Mark allocations are illustrative.
 - Question 7.
 - Solve 3x squared minus 10x plus 8 equals 0.
 - 3 times 8 equals 24: product 24, sum minus 10
-- 3x squared minus 6x minus 4x plus 8 equals 3x, x minus 2, minus 4, x minus 2
+- 3x squared minus 6x minus 4x plus 8 equals, 3x minus 4,, x minus 2
 - 3x minus 4,, x minus 2, equals 0
 - x equals 4 over 3 or x equals 2
 - Examiner tip: check by expanding your brackets.
@@ -55,7 +55,7 @@ Mark allocations are illustrative.
 - Question 8.
 - Solve 6x squared plus x minus 12 equals 0.
 - 6 times, minus 12, equals minus 72: numbers minus 8 and 9
-- 6x squared minus 8x plus 9x minus 12 equals 2x, 3x minus 4, plus 3, 3x minus 4
+- 6x squared minus 8x plus 9x minus 12 equals, 3x minus 4,, 2x plus 3
 - 3x minus 4,, 2x plus 3, equals 0
 - x equals 4 over 3 or x equals minus 3 over 2
 - Examiner tip: expand to check you get the original.

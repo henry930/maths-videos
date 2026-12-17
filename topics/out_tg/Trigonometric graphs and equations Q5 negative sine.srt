@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 5.
+
+2
+00:00:04,700 --> 00:00:13,000
+Read the question.
+
+3
+00:00:13,100 --> 00:00:19,400
+Reference angle: sin^(−1) 0.5 = 30°
+
+4
+00:00:19,500 --> 00:00:25,800
+Sine is negative in the 3rd and 4th quadrants
+
+5
+00:00:25,900 --> 00:00:33,041
+x = 180° + 30° = 210° and x = 360° − 30° = 330°
+
+6
+00:00:33,141 --> 00:00:38,641
+Examiner tip: ignore the sign for the reference angle.
+

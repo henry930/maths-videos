@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 8.
+
+2
+00:00:04,700 --> 00:00:13,000
+Read the question.
+
+3
+00:00:13,100 --> 00:00:19,400
+Expected sixes = 150 × 1/6 = 25
+
+4
+00:00:19,500 --> 00:00:25,800
+Relative frequency = 40 ÷ 150 = 0.27
+
+5
+00:00:25,900 --> 00:00:32,200
+0.27 is well above 1/6 = 0.17
+
+6
+00:00:32,300 --> 00:00:38,600
+Evidence of bias, but more rolls would be better
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: compare with the expected value.
+

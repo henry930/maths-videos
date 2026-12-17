@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 6.
+
+2
+00:00:04,700 --> 00:00:15,979
+Read the question.
+
+3
+00:00:16,079 --> 00:00:22,379
+Draw the line y = 3
+
+4
+00:00:22,479 --> 00:00:28,779
+x = 0 or x = 4
+
+5
+00:00:28,879 --> 00:00:34,379
+Examiner tip: read the x values of the intersections.
+
