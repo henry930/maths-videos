@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a tangent equation.
+
+2
+00:00:04,700 --> 00:00:11,000
+Solve tan x equals 1.
+
+3
+00:00:11,100 --> 00:00:17,400
+Inverse tan of 1 is 45 degrees.
+
+4
+00:00:17,500 --> 00:00:23,800
+So x equals 45.
+
+5
+00:00:23,900 --> 00:00:30,200
+Add 180: the other answer is 225.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: tan repeats every 180.
+

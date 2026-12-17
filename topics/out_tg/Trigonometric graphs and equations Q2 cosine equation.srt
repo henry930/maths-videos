@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a cosine equation.
+
+2
+00:00:04,700 --> 00:00:11,000
+Solve cosine x equals minus 0.5.
+
+3
+00:00:11,100 --> 00:00:17,400
+Inverse cosine gives 120 degrees.
+
+4
+00:00:17,500 --> 00:00:23,800
+So x equals 120.
+
+5
+00:00:23,900 --> 00:00:30,200
+The other is 360 minus 120, which is 240.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: cosine is symmetrical about 180.
+

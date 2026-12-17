@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a table of values.
+
+2
+00:00:04,700 --> 00:00:13,000
+For y equals x cubed minus 3 x, find y for x of minus 2, minus 1, 2.
+
+3
+00:00:13,100 --> 00:00:19,400
+At minus 2: minus 8 plus 6 is minus 2.
+
+4
+00:00:19,500 --> 00:00:25,800
+At minus 1: minus 1 plus 3 is 2.
+
+5
+00:00:25,900 --> 00:00:32,200
+At 2: 8 minus 6 is 2.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: use brackets for negatives.
+

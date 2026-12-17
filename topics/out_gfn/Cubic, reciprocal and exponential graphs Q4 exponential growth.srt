@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: exponential growth.
+
+2
+00:00:04,700 --> 00:00:14,000
+N equals 5 times 2 to the t. Find N at 4 hours, and when it passes 100.
+
+3
+00:00:14,100 --> 00:00:20,400
+At 4 hours: 5 times 16.
+
+4
+00:00:20,500 --> 00:00:26,800
+That is 80.
+
+5
+00:00:26,900 --> 00:00:33,200
+At 5 hours it is 160, so it passes 100 after 5 hours.
+
+6
+00:00:33,300 --> 00:00:38,800
+Examiner tip: check the value before.
+

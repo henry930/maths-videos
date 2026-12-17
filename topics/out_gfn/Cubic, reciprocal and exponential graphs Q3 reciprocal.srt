@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a reciprocal graph.
+
+2
+00:00:04,700 --> 00:00:13,000
+For y equals 1 over x, find the asymptotes and two values.
+
+3
+00:00:13,100 --> 00:00:19,400
+The asymptotes are x equals 0 and y equals 0.
+
+4
+00:00:19,500 --> 00:00:25,800
+At x equals 4, y is 0.25.
+
+5
+00:00:25,900 --> 00:00:32,200
+At x equals minus 0.5, y is minus 2.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: x cannot be zero.
+

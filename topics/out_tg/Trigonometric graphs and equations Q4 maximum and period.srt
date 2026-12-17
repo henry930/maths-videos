@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: maximum and period.
+
+2
+00:00:04,700 --> 00:00:11,000
+State the maximum and period of y equals 3 sine 2 x.
+
+3
+00:00:11,100 --> 00:00:17,400
+Sine is at most 1, so the maximum is 3.
+
+4
+00:00:17,500 --> 00:00:23,800
+The period is 360 divided by 2.
+
+5
+00:00:23,900 --> 00:00:30,200
+That is 180 degrees.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: divide 360 by the 2.
+

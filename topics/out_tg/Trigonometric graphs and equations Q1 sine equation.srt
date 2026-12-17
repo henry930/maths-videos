@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a sine equation.
+
+2
+00:00:04,700 --> 00:00:11,000
+Solve sine x equals 0.5 between 0 and 360 degrees.
+
+3
+00:00:11,100 --> 00:00:17,400
+Inverse sine of 0.5 is 30 degrees.
+
+4
+00:00:17,500 --> 00:00:23,800
+So x equals 30.
+
+5
+00:00:23,900 --> 00:00:30,200
+The other answer is 180 minus 30, which is 150.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: give both solutions.
+

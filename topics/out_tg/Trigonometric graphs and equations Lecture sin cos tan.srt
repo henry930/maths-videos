@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Sine and cosine graphs repeat every 360 degrees.
+
+2
+00:00:06,500 --> 00:00:12,800
+Tangent repeats every 180 degrees.
+
+3
+00:00:12,900 --> 00:00:19,200
+For sine, the second answer is 180 minus x.
+
+4
+00:00:19,300 --> 00:00:25,600
+For cosine, it is 360 minus x.
+
+5
+00:00:25,700 --> 00:00:32,000
+For tangent, add 180.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: use the graph for the second answer.
+

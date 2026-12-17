@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, find the base.
+
+2
+00:00:04,700 --> 00:00:12,000
+The graph y equals a to the x passes through 2, 9.
+
+3
+00:00:12,100 --> 00:00:18,400
+Substitute: 9 equals a squared.
+
+4
+00:00:18,500 --> 00:00:24,800
+So a is 3.
+
+5
+00:00:24,900 --> 00:00:31,200
+Check: 3 squared is 9.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: the base is positive.
+
