@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Branches from one point add to 1.
+
+2
+00:00:06,500 --> 00:00:12,800
+AND means multiply along the branches.
+
+3
+00:00:12,900 --> 00:00:19,200
+OR means add the different routes.
+
+4
+00:00:19,300 --> 00:00:25,600
+Without replacement, the numbers change.
+
+5
+00:00:25,700 --> 00:00:32,000
+For at least one, use 1 minus the chance of none.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: multiply along the branches, add the routes.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, bias.
+
+2
+00:00:04,700 --> 00:00:13,000
+A healthy eating survey is given only at a gym. Why is it biased?
+
+3
+00:00:13,100 --> 00:00:19,400
+Gym users are more likely to eat healthily.
+
+4
+00:00:19,500 --> 00:00:25,800
+So the sample does not represent everyone.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: say why they differ from the population.
+

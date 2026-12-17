@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Each point shows two values.
+
+2
+00:00:06,500 --> 00:00:12,800
+Positive correlation: both rise together.
+
+3
+00:00:12,900 --> 00:00:19,200
+Negative correlation: one rises as the other falls.
+
+4
+00:00:19,300 --> 00:00:25,600
+Draw a line of best fit through the middle of the points.
+
+5
+00:00:25,700 --> 00:00:32,000
+Predictions outside the data are unreliable.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: say what the correlation means in context.
+

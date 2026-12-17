@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a two stage tree.
+
+2
+00:00:04,700 --> 00:00:13,000
+Chance of rain 0.3; lateness depends on rain. Find P of late.
+
+3
+00:00:13,100 --> 00:00:19,400
+Rain then late: 0.3 times 0.2 is 0.06.
+
+4
+00:00:19,500 --> 00:00:25,800
+No rain then late: 0.7 times 0.1 is 0.07.
+
+5
+00:00:25,900 --> 00:00:32,200
+Add the routes.
+
+6
+00:00:32,300 --> 00:00:38,600
+The probability is 0.13.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: list every route to the event.
+

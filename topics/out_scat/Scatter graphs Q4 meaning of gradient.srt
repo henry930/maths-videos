@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, interpret the line.
+
+2
+00:00:04,700 --> 00:00:13,000
+Line through 0, 5 and 20, 45. Interpret gradient and intercept.
+
+3
+00:00:13,100 --> 00:00:19,400
+The gradient is 40 over 20, which is 2.
+
+4
+00:00:19,500 --> 00:00:25,800
+Cost rises by 2 pounds per hour.
+
+5
+00:00:25,900 --> 00:00:32,200
+The intercept is a fixed charge of 5 pounds.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: explain both in context with units.
+

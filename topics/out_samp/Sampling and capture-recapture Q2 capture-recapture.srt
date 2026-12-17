@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now capture-recapture.
+
+2
+00:00:04,700 --> 00:00:13,000
+50 tagged; a sample of 40 has 8 tagged. Estimate the population.
+
+3
+00:00:13,100 --> 00:00:19,400
+8 out of 40 are tagged: one fifth.
+
+4
+00:00:19,500 --> 00:00:25,800
+So 50 is about one fifth of the population.
+
+5
+00:00:25,900 --> 00:00:32,200
+N is 50 times 40 over 8, which is 250.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: tagged first time ÷ N = tagged in sample ÷ sample.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Frequency density is frequency divided by class width.
+
+2
+00:00:06,500 --> 00:00:12,800
+So frequency is density times class width.
+
+3
+00:00:12,900 --> 00:00:19,200
+Bars can have different widths.
+
+4
+00:00:19,300 --> 00:00:25,600
+The vertical axis is frequency density.
+
+5
+00:00:25,700 --> 00:00:32,000
+To estimate part of a bar, use part of its width.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: area, not height, is the frequency.
+

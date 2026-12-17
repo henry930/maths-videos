@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now find a frequency.
+
+2
+00:00:04,700 --> 00:00:13,000
+A bar from 20 to 40 has density 2.5. Find the frequency.
+
+3
+00:00:13,100 --> 00:00:19,400
+The width is 20.
+
+4
+00:00:19,500 --> 00:00:25,800
+2.5 times 20 is 50.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: frequency is the area of the bar.
+

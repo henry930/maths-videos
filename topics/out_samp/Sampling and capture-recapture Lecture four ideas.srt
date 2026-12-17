@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+A sample should represent the whole population.
+
+2
+00:00:06,500 --> 00:00:12,800
+Stratified sampling keeps groups in proportion.
+
+3
+00:00:12,900 --> 00:00:19,200
+Group sample is group over total times sample size.
+
+4
+00:00:19,300 --> 00:00:25,600
+For capture-recapture, N equals M times n over m.
+
+5
+00:00:25,700 --> 00:00:32,000
+A biased sample is not representative.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: the sample must be representative.
+

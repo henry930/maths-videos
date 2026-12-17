@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, the median.
+
+2
+00:00:04,700 --> 00:00:13,000
+Estimate the median from these three bars.
+
+3
+00:00:13,100 --> 00:00:19,400
+Areas: 15, 25 and 20, total 60.
+
+4
+00:00:19,500 --> 00:00:25,800
+The median is the 30th value.
+
+5
+00:00:25,900 --> 00:00:32,200
+It is in 10 to 20; 15 more of 25 needed.
+
+6
+00:00:32,300 --> 00:00:38,600
+10 plus 0.6 of 10 is 16.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: area gives frequency, then interpolate.
+

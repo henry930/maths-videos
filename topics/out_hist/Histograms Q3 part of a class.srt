@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, part of a class.
+
+2
+00:00:04,700 --> 00:00:13,000
+Density 1.2 on 10 to 30. Estimate the number from 10 to 16.
+
+3
+00:00:13,100 --> 00:00:19,400
+The width wanted is 6.
+
+4
+00:00:19,500 --> 00:00:25,800
+1.2 times 6.
+
+5
+00:00:25,900 --> 00:00:32,200
+That is 7.2, so about 7.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: use the width you want, not the class width.
+

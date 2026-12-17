@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now without replacement.
+
+2
+00:00:04,700 --> 00:00:13,000
+Five red, three blue, no replacement. One of each colour.
+
+3
+00:00:13,100 --> 00:00:19,400
+Red then blue: 5 over 8 times 3 over 7.
+
+4
+00:00:19,500 --> 00:00:25,800
+Blue then red: 3 over 8 times 5 over 7.
+
+5
+00:00:25,900 --> 00:00:32,200
+Add the two routes.
+
+6
+00:00:32,300 --> 00:00:38,600
+30 over 56 simplifies to 15 over 28.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: two routes, so add them.
+
