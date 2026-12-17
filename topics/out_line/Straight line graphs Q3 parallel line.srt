@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a parallel line.
+
+2
+00:00:04,700 --> 00:00:13,000
+Parallel to y = 2x + 5, through (3, 1). Find the equation.
+
+3
+00:00:13,100 --> 00:00:19,400
+Parallel means the same gradient, 2.
+
+4
+00:00:19,500 --> 00:00:25,800
+Substitute (3, 1): 1 = 6 + c.
+
+5
+00:00:25,900 --> 00:00:32,200
+So c = −5.
+
+6
+00:00:32,300 --> 00:00:37,600
+The line is y = 2x − 5.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: only the gradient is shared.
+

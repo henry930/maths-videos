@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+The intersection is everything in both sets.
+
+2
+00:00:06,500 --> 00:00:12,800
+The union is everything in either set.
+
+3
+00:00:12,900 --> 00:00:19,200
+A dash means not in the set.
+
+4
+00:00:19,300 --> 00:00:26,600
+n of A counts the elements. Do not count the overlap twice.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: fill in the middle first.
+

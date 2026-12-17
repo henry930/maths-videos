@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:04,600
+Today: solving quadratics by factorising.
+
+2
+00:00:04,700 --> 00:00:10,600
+Factorising is expanding brackets backwards. Start with (x + p)(x + q).
+
+3
+00:00:10,700 --> 00:00:16,000
+Expand it: x squared, plus qx, plus px, plus pq.
+
+4
+00:00:16,100 --> 00:00:21,600
+Collect the x terms: x squared plus p plus q, times x, plus pq.
+
+5
+00:00:21,700 --> 00:00:28,000
+So b is p plus q, and c is p times q.
+
+6
+00:00:28,100 --> 00:00:34,552
+For x² + 7x + 12: two numbers that add to 7 and multiply to 12.
+
+7
+00:00:34,652 --> 00:00:40,069
+They are 3 and 4, so it factorises as (x + 3)(x + 4).
+
+8
+00:00:40,169 --> 00:00:46,069
+To solve an equation: first make sure it equals zero.
+
+9
+00:00:46,169 --> 00:00:51,469
+Find two numbers that multiply to c and add to b.
+
+10
+00:00:51,569 --> 00:00:56,469
+Write them as two brackets.
+
+11
+00:00:56,569 --> 00:01:03,469
+Then use the zero rule: if two things multiply to zero, one of them must be zero.
+
+12
+00:01:03,569 --> 00:01:08,869
+Examiner tip: check by expanding your brackets.
+

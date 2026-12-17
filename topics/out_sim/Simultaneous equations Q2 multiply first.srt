@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now one equation needs multiplying.
+
+2
+00:00:04,700 --> 00:00:11,200
+Solve 2x + 3y = 12 and 5x − y = 13.
+
+3
+00:00:11,300 --> 00:00:18,000
+Multiply equation 2 by 3, so the y terms match.
+
+4
+00:00:18,100 --> 00:00:24,400
+Different signs, so add: 17x = 51.
+
+5
+00:00:24,500 --> 00:00:29,600
+So x = 3.
+
+6
+00:00:29,700 --> 00:00:36,000
+Substitute into equation 2: 15 − y = 13.
+
+7
+00:00:36,100 --> 00:00:41,400
+So y = 2.
+
+8
+00:00:41,500 --> 00:00:47,600
+Check in equation 1: 6 + 6 = 12.
+
+9
+00:00:47,700 --> 00:00:53,000
+Examiner tip: multiply every term.
+

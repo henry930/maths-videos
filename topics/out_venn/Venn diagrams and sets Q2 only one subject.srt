@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now one subject only.
+
+2
+00:00:04,700 --> 00:00:13,000
+22 study French, 8 study both. How many study French only?
+
+3
+00:00:13,100 --> 00:00:19,400
+The 22 includes the 8 who study both.
+
+4
+00:00:19,500 --> 00:00:25,800
+22 minus 8 is 14.
+
+5
+00:00:25,900 --> 00:00:31,200
+So 14 study French only.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: the 22 includes the overlap.
+

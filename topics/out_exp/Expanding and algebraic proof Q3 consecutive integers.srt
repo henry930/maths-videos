@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an algebraic proof.
+
+2
+00:00:04,700 --> 00:00:12,000
+Prove that the sum of three consecutive integers is a multiple of 3.
+
+3
+00:00:12,100 --> 00:00:18,400
+Call them n, n + 1 and n + 2.
+
+4
+00:00:18,500 --> 00:00:24,800
+The sum is 3 n plus 3.
+
+5
+00:00:24,900 --> 00:00:31,200
+Factorise: 3 times n plus 1.
+
+6
+00:00:31,300 --> 00:00:37,600
+That is 3 times an integer, so a multiple of 3.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: n plus 1 is an integer.
+

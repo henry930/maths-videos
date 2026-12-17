@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, adding fractions.
+
+2
+00:00:04,700 --> 00:00:11,000
+Work out two thirds plus three quarters.
+
+3
+00:00:11,100 --> 00:00:17,400
+The common denominator is 12.
+
+4
+00:00:17,500 --> 00:00:23,800
+8 twelfths plus 9 twelfths is 17 twelfths.
+
+5
+00:00:23,900 --> 00:00:29,200
+That is 1 and 5 twelfths.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: only add the tops.
+

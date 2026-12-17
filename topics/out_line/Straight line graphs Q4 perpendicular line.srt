@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a perpendicular line.
+
+2
+00:00:04,700 --> 00:00:13,000
+Perpendicular to y = 2x + 3, through (4, 1). Find the equation.
+
+3
+00:00:13,100 --> 00:00:19,400
+The gradient is the negative reciprocal: −½.
+
+4
+00:00:19,500 --> 00:00:25,800
+Substitute (4, 1): 1 = −2 + c.
+
+5
+00:00:25,900 --> 00:00:31,400
+So c = 3.
+
+6
+00:00:31,500 --> 00:00:37,800
+The line is y = −½x + 3.
+
+7
+00:00:37,900 --> 00:00:43,400
+Examiner tip: flip it and change the sign.
+

@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:04,800
+The quadratic formula also tells us how many solutions there are.
+
+2
+00:00:04,900 --> 00:00:12,041
+The equation x² + 4x + k = 0 has no real solutions. Find the range of values of k.
+
+3
+00:00:12,141 --> 00:00:17,214
+Write down a, b and c: a is 1, b is 4, c is k.
+
+4
+00:00:17,314 --> 00:00:23,814
+No real solutions means the number under the root is negative: b² − 4ac is less than 0.
+
+5
+00:00:23,914 --> 00:00:29,414
+Substitute: 4 squared minus 4 times 1 times k.
+
+6
+00:00:29,514 --> 00:00:34,014
+That's 16 minus 4k, less than 0.
+
+7
+00:00:34,114 --> 00:00:39,014
+Add 4k to both sides: 16 is less than 4k.
+
+8
+00:00:39,114 --> 00:00:43,814
+Divide by 4, and k is greater than 4.
+
+9
+00:00:43,914 --> 00:00:50,014
+Check with k = 5: the curve sits above the x-axis, so it never crosses it.
+
+10
+00:00:50,114 --> 00:00:55,414
+Examiner tip: dividing an inequality by a negative number flips the sign.
+
+11
+00:00:55,514 --> 00:01:00,014
+Here we added 4k instead, so no flip was needed.
+

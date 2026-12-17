@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now, is a number in the sequence?
+
+2
+00:00:04,700 --> 00:00:11,600
+The nth term is 5n − 1. Is 99 a term?
+
+3
+00:00:11,700 --> 00:00:18,000
+Set 5n − 1 equal to 99.
+
+4
+00:00:18,100 --> 00:00:23,600
+Add 1: 5n = 100.
+
+5
+00:00:23,700 --> 00:00:29,000
+Divide by 5: n = 20.
+
+6
+00:00:29,100 --> 00:00:35,400
+n is a whole number, so yes: 99 is the 20th term.
+
+7
+00:00:35,500 --> 00:00:41,600
+Check: 5 × 20 − 1 = 99.
+
+8
+00:00:41,700 --> 00:00:47,200
+Examiner tip: answer yes or no, with the term number.
+

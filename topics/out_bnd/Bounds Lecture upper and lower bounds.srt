@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,400
+A rounded number could be half a unit above or below.
+
+2
+00:00:07,500 --> 00:00:13,800
+For the largest sum or product, use both upper bounds.
+
+3
+00:00:13,900 --> 00:00:21,200
+For the largest difference or quotient, use upper and lower.
+
+4
+00:00:21,300 --> 00:00:27,600
+For the smallest, do the opposite.
+
+5
+00:00:27,700 --> 00:00:33,200
+Examiner tip: write the bounds first.
+

@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, a composite function.
+
+2
+00:00:04,700 --> 00:00:12,000
+f(x) = 2x + 1 and g(x) = x − 3. Find fg(x).
+
+3
+00:00:12,100 --> 00:00:18,400
+fg(x) means f of g(x), so g goes in first.
+
+4
+00:00:18,500 --> 00:00:24,800
+Replace x in f with (x − 3), using brackets.
+
+5
+00:00:24,900 --> 00:00:30,400
+Expand: 2x − 6 + 1.
+
+6
+00:00:30,500 --> 00:00:36,000
+So fg(x) = 2x − 5.
+
+7
+00:00:36,100 --> 00:00:43,000
+Check: x = 4 gives g = 1, then f = 3, and 2 × 4 − 5 = 3.
+
+8
+00:00:43,100 --> 00:00:48,600
+Examiner tip: use brackets round g(x).
+
+9
+00:00:48,700 --> 00:00:53,400
+Note gf(x) would give a different answer.
+

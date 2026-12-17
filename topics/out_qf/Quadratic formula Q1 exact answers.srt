@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:04,600
+Time to use the quadratic formula. We'll start with an exact answer.
+
+2
+00:00:04,700 --> 00:00:10,600
+Solve 2x² + 7x + 3 = 0 using the quadratic formula.
+
+3
+00:00:10,700 --> 00:00:16,200
+First, write down a, b and c: a is 2, b is 7, c is 3.
+
+4
+00:00:16,300 --> 00:00:26,545
+Now substitute into the formula, keeping every sign.
+
+5
+00:00:26,645 --> 00:00:32,345
+Under the root: 49 minus 24 is 25, and the square root of 25 is 5.
+
+6
+00:00:32,445 --> 00:00:38,207
+Now split into two answers: minus 7 plus 5, and minus 7 minus 5, each over 4.
+
+7
+00:00:38,307 --> 00:00:43,207
+So x is minus a half, or x is minus 3.
+
+8
+00:00:43,307 --> 00:00:49,207
+On the graph, the curve crosses the x-axis at exactly these two points.
+
+9
+00:00:49,307 --> 00:00:55,207
+Examiner tip: a perfect square under the root gives rational answers.
+
+10
+00:00:55,307 --> 00:00:59,607
+That means the equation also factorises, which gives you a quick check.
+

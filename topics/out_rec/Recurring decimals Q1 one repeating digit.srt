@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, one repeating digit.
+
+2
+00:00:04,700 --> 00:00:11,000
+Write 0.444 recurring as a fraction.
+
+3
+00:00:11,100 --> 00:00:17,400
+x is 0.444 and 10 x is 4.444.
+
+4
+00:00:17,500 --> 00:00:23,800
+Subtract: 9 x is 4.
+
+5
+00:00:23,900 --> 00:00:29,200
+So x is four ninths.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: check on your calculator.
+

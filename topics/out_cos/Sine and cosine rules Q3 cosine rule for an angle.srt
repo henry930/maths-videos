@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the cosine rule for an angle.
+
+2
+00:00:04,700 --> 00:00:11,000
+a = 7, b = 8, c = 9. Find angle C.
+
+3
+00:00:11,100 --> 00:00:17,400
+Three sides: use the cosine rule, rearranged.
+
+4
+00:00:17,500 --> 00:00:25,400
+cos C = (7^2 + 8^2 − 9^2) ÷ (2 × 7 × 8).
+
+5
+00:00:25,500 --> 00:00:31,000
+That is 32/112.
+
+6
+00:00:31,100 --> 00:00:37,400
+Use inverse cosine on 0.2857.
+
+7
+00:00:37,500 --> 00:00:42,800
+So angle C is 73.4°.
+
+8
+00:00:42,900 --> 00:00:48,400
+Examiner tip: C is opposite the side c.
+

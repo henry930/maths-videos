@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an algebraic proof.
+
+2
+00:00:04,700 --> 00:00:13,000
+Prove the product of two consecutive even numbers is a multiple of 4.
+
+3
+00:00:13,100 --> 00:00:19,400
+Let the numbers be 2 n and 2 n plus 2.
+
+4
+00:00:19,500 --> 00:00:25,800
+Multiply: 4 n squared plus 4 n.
+
+5
+00:00:25,900 --> 00:00:32,200
+Factorise: 4 n times n plus 1, a multiple of 4.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: finish with a conclusion.
+

@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:04,600
+Today: the quadratic formula. It solves any quadratic equation.
+
+2
+00:00:04,700 --> 00:00:11,497
+Where does it come from? Start with the general equation: ax² + bx + c = 0.
+
+3
+00:00:11,597 --> 00:00:16,497
+Divide everything by a.
+
+4
+00:00:16,597 --> 00:00:23,897
+Complete the square: halve b over a, giving b over 2a, and subtract its square.
+
+5
+00:00:23,997 --> 00:00:30,897
+Move the constant across and combine the fractions.
+
+6
+00:00:30,997 --> 00:00:36,497
+Square root both sides, with plus or minus.
+
+7
+00:00:36,597 --> 00:00:42,497
+Make x the subject, and that is the quadratic formula.
+
+8
+00:00:42,597 --> 00:00:48,897
+To use it, first rearrange so the equation equals zero.
+
+9
+00:00:48,997 --> 00:00:54,297
+Write down a, b and c, with their signs.
+
+10
+00:00:54,397 --> 00:01:01,697
+Substitute into the formula, with brackets around negatives.
+
+11
+00:01:01,797 --> 00:01:07,097
+The plus and the minus give your two answers.
+
+12
+00:01:07,197 --> 00:01:12,497
+The part under the root, b² − 4ac, is the discriminant.
+
+13
+00:01:12,597 --> 00:01:18,897
+Positive: two roots. Zero: one root. Negative: none.
+
+14
+00:01:18,997 --> 00:01:24,297
+Examiner tip: write the formula down first, then substitute.
+

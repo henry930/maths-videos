@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a lower bound of a quotient.
+
+2
+00:00:04,700 --> 00:00:13,000
+a is 7.2 and b is 0.5, both to one decimal place.
+
+3
+00:00:13,100 --> 00:00:19,400
+a is at least 7.15, b is below 0.55.
+
+4
+00:00:19,500 --> 00:00:25,800
+Smallest result: lower bound over upper bound.
+
+5
+00:00:25,900 --> 00:00:31,200
+7.15 divided by 0.55 is 13.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: small over big.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+Circumference is 2 pi r.
+
+2
+00:00:06,500 --> 00:00:12,800
+Area is pi r squared.
+
+3
+00:00:12,900 --> 00:00:20,200
+An arc is a fraction of the circumference: theta over 360.
+
+4
+00:00:20,300 --> 00:00:27,600
+A sector is the same fraction of the area.
+
+5
+00:00:27,700 --> 00:00:33,200
+Examiner tip: work out the fraction first.
+

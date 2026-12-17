@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: an equation in a pentagon.
+
+2
+00:00:04,700 --> 00:00:13,000
+Angles x, x plus 10, 2 x, 2 x plus 20, and 120. Find x.
+
+3
+00:00:13,100 --> 00:00:19,400
+A pentagon's interior angles add to 540.
+
+4
+00:00:19,500 --> 00:00:25,800
+Adding them gives 6 x plus 150.
+
+5
+00:00:25,900 --> 00:00:32,200
+So 6 x is 390.
+
+6
+00:00:32,300 --> 00:00:37,600
+x is 65 degrees.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: check the total is 540.
+

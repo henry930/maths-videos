@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:04,600
+This one doesn't look like a quadratic equation yet.
+
+2
+00:00:04,700 --> 00:00:10,200
+Solve x(x + 3) = 5. Give your answers to 2 decimal places.
+
+3
+00:00:10,300 --> 00:00:16,800
+First, expand the bracket and move everything to one side, so it equals zero.
+
+4
+00:00:16,900 --> 00:00:22,000
+Now a is 1, b is 3 and c is −5.
+
+5
+00:00:22,100 --> 00:00:30,621
+Substitute, keeping the brackets around the negative.
+
+6
+00:00:30,721 --> 00:00:37,172
+Minus 4 times minus 5 is plus 20, so under the root it's 9 plus 20, which is 29.
+
+7
+00:00:37,272 --> 00:00:43,772
+Plus gives 1.19. Minus gives −4.19.
+
+8
+00:00:43,872 --> 00:00:49,372
+Check on the graph: the curve crosses the x-axis at these two points.
+
+9
+00:00:49,472 --> 00:00:54,972
+Examiner tip: rearrange to equal zero before using the formula.
+
+10
+00:00:55,072 --> 00:00:59,172
+If you skip that, a, b and c will all be wrong.
+

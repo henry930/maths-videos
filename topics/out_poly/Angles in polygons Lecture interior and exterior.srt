@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,400
+Interior angles add up to n minus 2, times 180 degrees.
+
+2
+00:00:07,500 --> 00:00:13,800
+Exterior angles always add up to 360 degrees.
+
+3
+00:00:13,900 --> 00:00:20,200
+In a regular polygon, each exterior angle is 360 over n.
+
+4
+00:00:20,300 --> 00:00:26,600
+Interior plus exterior makes a straight line: 180.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: exterior angles are the quick route.
+

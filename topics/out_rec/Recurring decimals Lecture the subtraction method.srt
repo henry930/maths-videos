@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+Let x equal the recurring decimal.
+
+2
+00:00:06,500 --> 00:00:12,800
+Multiply by 10 to shift the repeat along.
+
+3
+00:00:12,900 --> 00:00:19,200
+Subtract, and the repeating tails cancel.
+
+4
+00:00:19,300 --> 00:00:26,600
+Solve for x. 9 x is 7, so x is seven ninths.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: line up the repeats.
+

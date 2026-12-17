@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a Venn diagram problem.
+
+2
+00:00:04,700 --> 00:00:13,000
+Class of 40: 22 French, 18 Spanish, 8 both. How many study neither?
+
+3
+00:00:13,100 --> 00:00:19,400
+22 plus 18 minus 8 is 32 in either.
+
+4
+00:00:19,500 --> 00:00:25,800
+Take that from the class of 40.
+
+5
+00:00:25,900 --> 00:00:31,200
+So 8 study neither.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: subtract the overlap once.
+

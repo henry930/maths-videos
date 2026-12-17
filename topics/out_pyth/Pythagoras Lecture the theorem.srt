@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: Pythagoras' theorem.
+
+2
+00:00:05,500 --> 00:00:12,400
+In a right-angled triangle, a^2 + b^2 = c^2, where c is the longest side.
+
+3
+00:00:12,500 --> 00:00:18,800
+For the 3, 4 triangle: 9 + 16 = 25.
+
+4
+00:00:18,900 --> 00:00:24,200
+So c = √25 = 5.
+
+5
+00:00:24,300 --> 00:00:30,600
+To find a short side, subtract: a^2 = c^2 − b^2.
+
+6
+00:00:30,700 --> 00:00:37,600
+With c = 13 and b = 5: 169 − 25 = 144, so a = 12.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: the hypotenuse is the longest side.
+

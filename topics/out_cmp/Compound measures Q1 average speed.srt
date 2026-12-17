@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, average speed.
+
+2
+00:00:04,700 --> 00:00:12,000
+A train travels 150 kilometres in 2.5 hours. Find its speed.
+
+3
+00:00:12,100 --> 00:00:18,400
+Speed is distance over time: 150 over 2.5.
+
+4
+00:00:18,500 --> 00:00:23,800
+That is 60 kilometres per hour.
+
+5
+00:00:23,900 --> 00:00:29,400
+Examiner tip: write the units.
+

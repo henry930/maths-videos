@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now expanding brackets that contain surds.
+
+2
+00:00:04,700 --> 00:00:11,000
+Expand and simplify (3 + √5)(2 − √5).
+
+3
+00:00:11,100 --> 00:00:20,310
+Multiply all four pairs: 3 × 2 is 6, 3 × −√5 is −3√5, √5 × 2 is 2√5.
+
+4
+00:00:20,410 --> 00:00:26,517
+And √5 × −√5 is −5, because √5 × √5 = 5.
+
+5
+00:00:26,617 --> 00:00:32,517
+Collect the whole numbers: 6 − 5 = 1.
+
+6
+00:00:32,617 --> 00:00:38,517
+Collect the surds: −3√5 + 2√5 = −√5.
+
+7
+00:00:38,617 --> 00:00:43,517
+So the answer is 1 − √5.
+
+8
+00:00:43,617 --> 00:00:49,517
+Examiner tip: multiply every term by every term.
+
+9
+00:00:49,617 --> 00:00:53,917
+Four products from two brackets of two terms.
+

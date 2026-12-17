@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, estimating distance.
+
+2
+00:00:04,700 --> 00:00:14,000
+Speeds at 0, 2, 4, 6 seconds are 0, 6, 10, 12. Use three trapezia.
+
+3
+00:00:14,100 --> 00:00:20,400
+First strip: half times 2 times 6 is 6.
+
+4
+00:00:20,500 --> 00:00:26,800
+Next strips are 16 and 22.
+
+5
+00:00:26,900 --> 00:00:33,200
+Add them: 44 metres.
+
+6
+00:00:33,300 --> 00:00:38,800
+Examiner tip: use every strip once.
+

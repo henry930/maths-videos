@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a cyclic quadrilateral.
+
+2
+00:00:04,700 --> 00:00:13,000
+A B C D is cyclic, angle D A B is 105. Find angle B C D.
+
+3
+00:00:13,100 --> 00:00:19,400
+Opposite angles add to 180: 180 minus 105.
+
+4
+00:00:19,500 --> 00:00:24,800
+So angle B C D is 75 degrees.
+
+5
+00:00:24,900 --> 00:00:30,400
+Examiner tip: opposite angles only.
+

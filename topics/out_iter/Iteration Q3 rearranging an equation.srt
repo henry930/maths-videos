@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now rearranging for iteration.
+
+2
+00:00:04,700 --> 00:00:13,000
+Show x cubed plus x minus 3 equals 0 rearranges to x equals the cube root of 3 minus x.
+
+3
+00:00:13,100 --> 00:00:19,400
+Start with the equation.
+
+4
+00:00:19,500 --> 00:00:25,800
+Move the x and the 3: x cubed equals 3 minus x.
+
+5
+00:00:25,900 --> 00:00:32,200
+Take the cube root of both sides.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: isolate x cubed first.
+

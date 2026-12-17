@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: inverse proportion.
+
+2
+00:00:04,700 --> 00:00:13,221
+y is inversely proportional to x. y = 6 when x = 4. Find y when x = 8, and x when y = 2.
+
+3
+00:00:13,321 --> 00:00:18,821
+Inverse proportion means y = k over x.
+
+4
+00:00:18,921 --> 00:00:25,221
+Substitute: 6 = k/4, so k = 24.
+
+5
+00:00:25,321 --> 00:00:31,621
+When x = 8: y = 24 ÷ 8 = 3.
+
+6
+00:00:31,721 --> 00:00:38,021
+When y = 2: x = 24 ÷ 2 = 12.
+
+7
+00:00:38,121 --> 00:00:43,621
+Examiner tip: rearrange to find x.
+

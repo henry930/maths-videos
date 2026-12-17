@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now compare two box plots.
+
+2
+00:00:04,700 --> 00:00:13,000
+A has median 27, IQR 18. B has median 31, IQR 10.
+
+3
+00:00:13,100 --> 00:00:19,400
+B has the higher median, so is higher on average.
+
+4
+00:00:19,500 --> 00:00:25,800
+B has the smaller IQR, so is more consistent.
+
+5
+00:00:25,900 --> 00:00:32,200
+Always say what it means in context.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: compare in context.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now slowing down.
+
+2
+00:00:04,700 --> 00:00:12,000
+A train slows from 20 to 8 metres per second in 4 seconds.
+
+3
+00:00:12,100 --> 00:00:18,400
+Change in speed is 8 minus 20, which is minus 12.
+
+4
+00:00:18,500 --> 00:00:24,800
+Minus 12 over 4 is minus 3.
+
+5
+00:00:24,900 --> 00:00:31,200
+So the deceleration is 3 metres per second squared.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: state it as a deceleration.
+

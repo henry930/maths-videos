@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: converting units.
+
+2
+00:00:04,700 --> 00:00:11,000
+Convert 72 kilometres per hour into metres per second.
+
+3
+00:00:11,100 --> 00:00:17,400
+72 kilometres is 72,000 metres.
+
+4
+00:00:17,500 --> 00:00:23,800
+One hour is 3600 seconds.
+
+5
+00:00:23,900 --> 00:00:30,200
+72,000 over 3600 is 20 metres per second.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: divide by 3.6 as a shortcut.
+

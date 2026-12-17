@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a linear sequence.
+
+2
+00:00:04,700 --> 00:00:11,000
+Find the nth term of 7, 11, 15, 19.
+
+3
+00:00:11,100 --> 00:00:17,400
+The difference is 4, so the nth term starts 4n.
+
+4
+00:00:17,500 --> 00:00:23,800
+For n = 1, 4n gives 4, but we need 7: add 3.
+
+5
+00:00:23,900 --> 00:00:29,200
+So the nth term is 4n + 3.
+
+6
+00:00:29,300 --> 00:00:35,400
+Check n = 4: 4 × 4 + 3 = 19.
+
+7
+00:00:35,500 --> 00:00:41,000
+Examiner tip: use the first term for the constant.
+

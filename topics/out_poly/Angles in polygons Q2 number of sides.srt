@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now finding the number of sides.
+
+2
+00:00:04,700 --> 00:00:12,000
+Each exterior angle of a regular polygon is 24 degrees.
+
+3
+00:00:12,100 --> 00:00:18,400
+Exterior angle is 360 over n.
+
+4
+00:00:18,500 --> 00:00:24,800
+So n is 360 divided by 24.
+
+5
+00:00:24,900 --> 00:00:30,200
+That is 15 sides.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: 360 over the exterior angle.
+

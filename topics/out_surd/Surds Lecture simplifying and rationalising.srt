@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: surds. A surd is a root that isn't a whole number.
+
+2
+00:00:05,500 --> 00:00:11,600
+We'll simplify √50 and rationalise 1/√2.
+
+3
+00:00:11,700 --> 00:00:18,000
+The key rule: √(a × b) = √a × √b.
+
+4
+00:00:18,100 --> 00:00:24,800
+To simplify, look for a square factor: 50 = 25 × 2.
+
+5
+00:00:24,900 --> 00:00:30,000
+√25 is 5, so √50 = 5√2.
+
+6
+00:00:30,100 --> 00:00:37,400
+To rationalise 1/√2, multiply top and bottom by √2.
+
+7
+00:00:37,500 --> 00:00:42,800
+√2 × √2 = 2, so the answer is √2/2.
+
+8
+00:00:42,900 --> 00:00:49,800
+With two terms on the bottom, use the conjugate.
+
+9
+00:00:49,900 --> 00:00:57,600
+(3 + √5)(3 − √5) = 9 − 5 = 4. The surds cancel.
+
+10
+00:00:57,700 --> 00:01:04,000
+Remember: √a × √a = a.
+
+11
+00:01:04,100 --> 00:01:09,600
+Examiner tip: always leave your answer fully simplified.
+

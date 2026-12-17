@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now vector geometry.
+
+2
+00:00:04,700 --> 00:00:12,000
+OA = a, OB = b, M is the midpoint of AB. Find OM.
+
+3
+00:00:12,100 --> 00:00:18,400
+First AB: from A to O to B, so b − a.
+
+4
+00:00:18,500 --> 00:00:24,800
+M is halfway, so AM is half of b − a.
+
+5
+00:00:24,900 --> 00:00:31,200
+Go from O to A, then A to M.
+
+6
+00:00:31,300 --> 00:00:37,600
+OM = ½a + ½b.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: midpoint is half the sum.
+

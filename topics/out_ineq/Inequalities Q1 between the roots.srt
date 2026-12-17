@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:04,800
+We solve the equation first, then use a sketch.
+
+2
+00:00:04,900 --> 00:00:10,400
+Solve x² + x − 6 < 0.
+
+3
+00:00:10,500 --> 00:00:16,200
+Step 1: solve x² + x − 6 = 0.
+
+4
+00:00:16,300 --> 00:00:21,200
+Factorise: (x + 3)(x − 2) = 0.
+
+5
+00:00:21,300 --> 00:00:26,200
+The critical values are −3 and 2.
+
+6
+00:00:26,300 --> 00:00:31,600
+Step 2: sketch a U-shape through −3 and 2.
+
+7
+00:00:31,700 --> 00:00:38,200
+Step 3: less than 0 means below the axis.
+
+8
+00:00:38,300 --> 00:00:44,752
+That's the part between −3 and 2: −3 < x < 2.
+
+9
+00:00:44,852 --> 00:00:51,352
+On the graph, the curve is below the axis between −3 and 2.
+
+10
+00:00:51,452 --> 00:00:56,752
+Examiner tip: always sketch the curve before you answer.
+
+11
+00:00:56,852 --> 00:01:00,952
+It stops you choosing the wrong region.
+

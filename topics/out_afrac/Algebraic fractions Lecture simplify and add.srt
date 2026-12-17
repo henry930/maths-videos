@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: algebraic fractions, simplifying and adding.
+
+2
+00:00:05,500 --> 00:00:11,800
+First, simplify (x² − 9)/(x + 3).
+
+3
+00:00:11,900 --> 00:00:18,200
+Factorise the top: x² − 9 is (x − 3)(x + 3).
+
+4
+00:00:18,300 --> 00:00:24,600
+Cancel the common factor (x + 3) from top and bottom.
+
+5
+00:00:24,700 --> 00:00:30,800
+That leaves x − 3.
+
+6
+00:00:30,900 --> 00:00:37,800
+Now add 1/x and 2/(x + 1).
+
+7
+00:00:37,900 --> 00:00:44,800
+Use a common denominator: x times (x + 1).
+
+8
+00:00:44,900 --> 00:00:52,200
+The numerator is (x + 1) + 2x, which is 3x + 1.
+
+9
+00:00:52,300 --> 00:00:57,800
+Examiner tip: never cancel single terms, only factors.
+

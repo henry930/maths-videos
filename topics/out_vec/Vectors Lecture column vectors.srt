@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+A column vector gives a move: across, then up or down.
+
+2
+00:00:06,500 --> 00:00:12,800
+To add vectors, add the tops and add the bottoms.
+
+3
+00:00:12,900 --> 00:00:19,200
+To multiply by a number, multiply both parts.
+
+4
+00:00:19,300 --> 00:00:26,600
+The length uses Pythagoras: root of x squared plus y squared.
+
+5
+00:00:26,700 --> 00:00:34,000
+For AB, travel from A to O, then O to B: b minus a.
+
+6
+00:00:34,100 --> 00:00:39,600
+Examiner tip: write the route as a journey.
+

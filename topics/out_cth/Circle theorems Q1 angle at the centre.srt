@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the angle at the centre.
+
+2
+00:00:04,700 --> 00:00:13,000
+The angle at the circumference is 35. Find the angle at the centre.
+
+3
+00:00:13,100 --> 00:00:19,400
+The centre angle is double: 2 times 35.
+
+4
+00:00:19,500 --> 00:00:24,800
+So it is 70 degrees.
+
+5
+00:00:24,900 --> 00:00:30,400
+Examiner tip: the centre angle is bigger.
+

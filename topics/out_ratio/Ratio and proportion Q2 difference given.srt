@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the difference is given.
+
+2
+00:00:04,700 --> 00:00:12,600
+Amir and Beth share in the ratio 2 to 3. Beth gets £18 more. Find the total.
+
+3
+00:00:12,700 --> 00:00:19,000
+Beth has 3 parts and Amir 2: the difference is 1 part.
+
+4
+00:00:19,100 --> 00:00:24,600
+That one part is £18.
+
+5
+00:00:24,700 --> 00:00:31,000
+The total is 2 + 3 = 5 parts.
+
+6
+00:00:31,100 --> 00:00:36,600
+5 × £18 = £90.
+
+7
+00:00:36,700 --> 00:00:43,600
+Check: Amir £36, Beth £54, and 54 − 36 = 18.
+
+8
+00:00:43,700 --> 00:00:49,200
+Examiner tip: link the difference to the parts.
+

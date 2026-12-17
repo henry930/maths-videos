@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a pyramid.
+
+2
+00:00:04,700 --> 00:00:14,000
+A pyramid has base side 8 and sloping edges 10. Find its height.
+
+3
+00:00:14,100 --> 00:00:20,400
+The base diagonal is root 128.
+
+4
+00:00:20,500 --> 00:00:26,800
+Half of it squared is 32.
+
+5
+00:00:26,900 --> 00:00:33,200
+h squared is 100 minus 32, which is 68.
+
+6
+00:00:33,300 --> 00:00:39,600
+So h is 8.25 centimetres.
+
+7
+00:00:39,700 --> 00:00:45,200
+Examiner tip: use half the diagonal.
+

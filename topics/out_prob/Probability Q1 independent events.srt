@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, independent events.
+
+2
+00:00:04,700 --> 00:00:12,600
+4 red and 6 green counters, one taken and replaced, twice. Find P(both green).
+
+3
+00:00:12,700 --> 00:00:18,200
+P(green) is 6 out of 10.
+
+4
+00:00:18,300 --> 00:00:24,600
+It is replaced, so the second pick is the same.
+
+5
+00:00:24,700 --> 00:00:31,000
+Both green means AND: multiply 6/10 × 6/10.
+
+6
+00:00:31,100 --> 00:00:37,400
+That is 36/100, which simplifies to 9/25.
+
+7
+00:00:37,500 --> 00:00:43,000
+Examiner tip: simplify, or give a decimal.
+

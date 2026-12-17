@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a bracket with a fractional power.
+
+2
+00:00:04,700 --> 00:00:11,000
+Simplify (27x^6) to the power 2/3.
+
+3
+00:00:11,100 --> 00:00:18,000
+Cube root first: 27 gives 3, and x^6 gives x^2.
+
+4
+00:00:18,100 --> 00:00:24,400
+Now square: 3^2 = 9, and (x^2)^2 = x^4.
+
+5
+00:00:24,500 --> 00:00:29,800
+The answer is 9x^4.
+
+6
+00:00:29,900 --> 00:00:36,000
+Check with x = 1: 27^(2/3) = 9.
+
+7
+00:00:36,100 --> 00:00:41,600
+Examiner tip: apply the index to the number and the letter.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+A reflection needs a mirror line.
+
+2
+00:00:06,500 --> 00:00:12,800
+A rotation needs an angle, a direction and a centre.
+
+3
+00:00:12,900 --> 00:00:19,200
+A translation is a column vector.
+
+4
+00:00:19,300 --> 00:00:26,600
+An enlargement needs a scale factor and a centre.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: name the transformation first.
+

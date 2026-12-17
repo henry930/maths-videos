@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, the length of a vector.
+
+2
+00:00:04,700 --> 00:00:11,000
+Find the length of the vector (5, 12).
+
+3
+00:00:11,100 --> 00:00:17,400
+Use Pythagoras: root of x^2 + y^2.
+
+4
+00:00:17,500 --> 00:00:23,800
+25 + 144 = 169.
+
+5
+00:00:23,900 --> 00:00:29,200
+The root of 169 is 13.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: a length is never negative.
+

@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: an angle of elevation.
+
+2
+00:00:04,700 --> 00:00:13,566
+50 m from a tower, the angle of elevation of the top is 28°. Find the height.
+
+3
+00:00:13,666 --> 00:00:19,966
+The height is opposite, and 50 m is adjacent: use tangent.
+
+4
+00:00:20,066 --> 00:00:26,366
+tan 28° = h/50.
+
+5
+00:00:26,466 --> 00:00:32,766
+Multiply by 50: h = 50 × tan 28°.
+
+6
+00:00:32,866 --> 00:00:38,166
+The calculator shows 26.585.
+
+7
+00:00:38,266 --> 00:00:44,566
+Rounded: the tower is 26.6 m tall.
+
+8
+00:00:44,666 --> 00:00:50,166
+Examiner tip: round at the end.
+

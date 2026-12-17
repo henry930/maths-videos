@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the sum of interior angles.
+
+2
+00:00:04,700 --> 00:00:11,000
+Work out the interior angle sum of a hexagon.
+
+3
+00:00:11,100 --> 00:00:17,400
+A hexagon has 6 sides.
+
+4
+00:00:17,500 --> 00:00:23,800
+6 minus 2, times 180.
+
+5
+00:00:23,900 --> 00:00:29,200
+That is 720 degrees.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: a hexagon is 4 triangles.
+

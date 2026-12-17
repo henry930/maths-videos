@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a straightforward one with positive numbers.
+
+2
+00:00:04,700 --> 00:00:10,000
+Solve x² + 7x + 12 = 0.
+
+3
+00:00:10,100 --> 00:00:17,400
+Find two numbers that multiply to 12 and add to 7. Try 3 and 4.
+
+4
+00:00:17,500 --> 00:00:23,000
+Write them as brackets: (x + 3)(x + 4) = 0.
+
+5
+00:00:23,100 --> 00:00:29,400
+Now the zero rule: either x + 3 = 0, or x + 4 = 0.
+
+6
+00:00:29,500 --> 00:00:34,800
+So x = −3, or x = −4.
+
+7
+00:00:34,900 --> 00:00:40,800
+The graph agrees: the curve crosses the x-axis at these two points.
+
+8
+00:00:40,900 --> 00:00:46,200
+Examiner tip: the roots are where the curve crosses the x-axis.
+
+9
+00:00:46,300 --> 00:00:50,600
+That's a quick way to sanity-check an answer.
+

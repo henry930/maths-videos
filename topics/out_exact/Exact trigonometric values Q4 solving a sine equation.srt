@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: solving a sine equation.
+
+2
+00:00:04,700 --> 00:00:12,000
+Solve sin x equals a half, between 0 and 360 degrees.
+
+3
+00:00:12,100 --> 00:00:18,400
+Inverse sine of a half is 30 degrees.
+
+4
+00:00:18,500 --> 00:00:24,800
+Sine is also positive at 180 minus 30.
+
+5
+00:00:24,900 --> 00:00:30,200
+So x is 30 and 150 degrees.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: sine has two answers.
+

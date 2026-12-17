@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now direct proportion.
+
+2
+00:00:04,700 --> 00:00:11,600
+y is directly proportional to x. y = 12 when x = 4. Find y when x = 10.
+
+3
+00:00:11,700 --> 00:00:17,000
+Direct proportion means y = kx.
+
+4
+00:00:17,100 --> 00:00:23,400
+Substitute: 12 = k × 4, so k = 3.
+
+5
+00:00:23,500 --> 00:00:28,800
+The formula is y = 3x.
+
+6
+00:00:28,900 --> 00:00:34,200
+When x = 10, y = 30.
+
+7
+00:00:34,300 --> 00:00:39,800
+Examiner tip: find k first.
+

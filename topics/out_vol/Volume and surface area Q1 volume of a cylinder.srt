@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the volume of a cylinder.
+
+2
+00:00:04,700 --> 00:00:12,000
+Radius 4 cm, height 10 cm. Find the volume.
+
+3
+00:00:12,100 --> 00:00:18,400
+Volume is pi r squared h.
+
+4
+00:00:18,500 --> 00:00:24,800
+4 squared times 10 is 160, so 160 pi.
+
+5
+00:00:24,900 --> 00:00:30,200
+That is 503 cubic centimetres.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: volume units are cubed.
+

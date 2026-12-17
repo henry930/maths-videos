@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:04,600
+Today: solving quadratic inequalities.
+
+2
+00:00:04,700 --> 00:00:11,000
+Solve x² − 2x − 3 < 0. We use four steps.
+
+3
+00:00:11,100 --> 00:00:17,000
+Step 1: solve the equation x² − 2x − 3 = 0.
+
+4
+00:00:17,100 --> 00:00:21,800
+Factorise: (x − 3)(x + 1) = 0.
+
+5
+00:00:21,900 --> 00:00:26,800
+The critical values are −1 and 3.
+
+6
+00:00:26,900 --> 00:00:32,600
+Step 2: sketch the curve. Positive x² gives a U-shape.
+
+7
+00:00:32,700 --> 00:00:39,000
+Step 3: less than 0 means below the axis.
+
+8
+00:00:39,100 --> 00:00:44,600
+Step 4: write the answer as an inequality.
+
+9
+00:00:44,700 --> 00:00:53,000
+Below the axis is between the roots. Above the axis is outside.
+
+10
+00:00:53,100 --> 00:01:00,400
+On the sketch, the curve is below the axis between −1 and 3.
+
+11
+00:01:00,500 --> 00:01:05,800
+Examiner tip: always sketch before you write the answer.
+

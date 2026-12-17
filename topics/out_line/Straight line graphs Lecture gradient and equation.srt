@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Gradient is the change in y divided by the change in x.
+
+2
+00:00:06,500 --> 00:00:12,800
+A straight line has the equation y = mx + c.
+
+3
+00:00:12,900 --> 00:00:19,200
+Parallel lines have the same gradient.
+
+4
+00:00:19,300 --> 00:00:26,600
+Perpendicular gradients multiply to −1: the negative reciprocal.
+
+5
+00:00:26,700 --> 00:00:33,000
+To find c, substitute a point on the line.
+
+6
+00:00:33,100 --> 00:00:38,600
+Examiner tip: always substitute a point to find c.
+

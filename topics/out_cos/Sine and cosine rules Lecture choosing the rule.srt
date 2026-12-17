@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: the sine and cosine rules.
+
+2
+00:00:05,500 --> 00:00:12,800
+Sine rule: use it when you have a side and its opposite angle.
+
+3
+00:00:12,900 --> 00:00:20,200
+Cosine rule: use it with two sides and the angle between, or all three sides.
+
+4
+00:00:20,300 --> 00:00:27,200
+The area of a triangle is half a b sine C.
+
+5
+00:00:27,300 --> 00:00:32,800
+Examiner tip: decide which rule first.
+

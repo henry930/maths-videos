@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now translating sideways.
+
+2
+00:00:04,700 --> 00:00:13,000
+Turning point 2, 3. Find the turning point of f of x minus 3.
+
+3
+00:00:13,100 --> 00:00:19,400
+The minus 3 is inside, so x moves the opposite way: right 3.
+
+4
+00:00:19,500 --> 00:00:25,800
+2 plus 3 is 5, so the point is 5, 3.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: inside does the opposite.
+

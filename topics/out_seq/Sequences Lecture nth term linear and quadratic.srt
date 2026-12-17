@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: finding the nth term.
+
+2
+00:00:05,500 --> 00:00:12,400
+The sequence 5, 8, 11, 14 goes up by 3 each time.
+
+3
+00:00:12,500 --> 00:00:18,800
+So it starts 3n. Compare: 3 × 1 = 3, but the first term is 5.
+
+4
+00:00:18,900 --> 00:00:24,200
+So the nth term is 3n + 2.
+
+5
+00:00:24,300 --> 00:00:30,600
+Check n = 2: 3 × 2 + 2 = 8. And the 10th term is 32.
+
+6
+00:00:30,700 --> 00:00:38,000
+A quadratic sequence has a constant second difference.
+
+7
+00:00:38,100 --> 00:00:45,400
+Here it is 2, so a is half of that: 1, giving n^2 + n.
+
+8
+00:00:45,500 --> 00:00:51,000
+Examiner tip: test your nth term on the first terms.
+

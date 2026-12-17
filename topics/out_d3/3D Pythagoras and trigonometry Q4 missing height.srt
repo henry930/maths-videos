@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: a missing side.
+
+2
+00:00:04,700 --> 00:00:14,000
+A 6 by 8 by h cuboid has space diagonal 15. Find h.
+
+3
+00:00:14,100 --> 00:00:20,400
+36 plus 64 plus h squared equals 225.
+
+4
+00:00:20,500 --> 00:00:26,800
+h squared is 125.
+
+5
+00:00:26,900 --> 00:00:33,200
+h is 11.2 centimetres.
+
+6
+00:00:33,300 --> 00:00:38,800
+Examiner tip: subtract, then root.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: the trapezium rule.
+
+2
+00:00:04,700 --> 00:00:14,000
+Strips of width 3 have heights 3, 5, 6, 5, 2. Estimate the area.
+
+3
+00:00:14,100 --> 00:00:20,400
+Add the ends, and double the middle heights.
+
+4
+00:00:20,500 --> 00:00:26,800
+That is 1.5 times 37.
+
+5
+00:00:26,900 --> 00:00:33,200
+The area is 55.5 square centimetres.
+
+6
+00:00:33,300 --> 00:00:38,800
+Examiner tip: double only the middle heights.
+

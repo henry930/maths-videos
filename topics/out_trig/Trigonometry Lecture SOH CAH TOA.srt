@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: right-angled trigonometry.
+
+2
+00:00:05,500 --> 00:00:12,800
+Label the sides from the angle: opposite, adjacent and hypotenuse.
+
+3
+00:00:12,900 --> 00:00:20,200
+Remember SOH CAH TOA: sine is O over H, cosine is A over H, tangent is O over A.
+
+4
+00:00:20,300 --> 00:00:27,786
+To find a side: if sin 30° = x/10, then x = 10 × sin 30°.
+
+5
+00:00:27,886 --> 00:00:33,186
+That gives x = 5.
+
+6
+00:00:33,286 --> 00:00:40,586
+To find an angle, use the inverse: tan θ = 3/4.
+
+7
+00:00:40,686 --> 00:00:46,986
+θ = tan⁻^1(0.75) = 36.9°.
+
+8
+00:00:47,086 --> 00:00:52,586
+Examiner tip: check your calculator is in degrees.
+

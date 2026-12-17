@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now one with negative numbers.
+
+2
+00:00:04,700 --> 00:00:10,000
+Solve x² − 5x − 14 = 0.
+
+3
+00:00:10,100 --> 00:00:16,400
+The last number is negative, so one of our numbers is positive and one is negative.
+
+4
+00:00:16,500 --> 00:00:24,800
+Pairs that multiply to −14: we need them to add to −5. That's −7 and 2.
+
+5
+00:00:24,900 --> 00:00:30,200
+So the brackets are (x − 7)(x + 2).
+
+6
+00:00:30,300 --> 00:00:36,200
+Set each bracket to zero: x − 7 = 0, or x + 2 = 0.
+
+7
+00:00:36,300 --> 00:00:41,200
+So x = 7, or x = −2.
+
+8
+00:00:41,300 --> 00:00:46,800
+On the graph, the curve crosses the axis at −2 and 7.
+
+9
+00:00:46,900 --> 00:00:52,200
+Examiner tip: check the two numbers add to b, signs included.
+
+10
+00:00:52,300 --> 00:00:56,400
+A swapped sign gives the wrong answers.
+

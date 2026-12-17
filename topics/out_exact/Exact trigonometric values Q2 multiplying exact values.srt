@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now multiplying exact values.
+
+2
+00:00:04,700 --> 00:00:11,000
+Find the exact value of sin 60 times tan 45.
+
+3
+00:00:11,100 --> 00:00:17,400
+Sine 60 is root 3 over 2, and tan 45 is 1.
+
+4
+00:00:17,500 --> 00:00:22,800
+The answer is root 3 over 2.
+
+5
+00:00:22,900 --> 00:00:28,400
+Examiner tip: keep the surd.
+

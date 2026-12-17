@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now finding a short side.
+
+2
+00:00:04,700 --> 00:00:11,000
+Hypotenuse 13 cm, one side 5 cm. Find the other side.
+
+3
+00:00:11,100 --> 00:00:17,400
+A short side: subtract the squares from the hypotenuse.
+
+4
+00:00:17,500 --> 00:00:23,000
+That is 169 − 25 = 144.
+
+5
+00:00:23,100 --> 00:00:28,400
+So the side is 12 cm.
+
+6
+00:00:28,500 --> 00:00:34,600
+Sense check: 12 is shorter than 13.
+
+7
+00:00:34,700 --> 00:00:40,200
+Examiner tip: subtract for a short side.
+

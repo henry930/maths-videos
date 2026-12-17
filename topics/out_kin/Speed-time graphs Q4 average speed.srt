@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last: average speed.
+
+2
+00:00:04,700 --> 00:00:12,000
+115 metres in 15 seconds. Find the average speed.
+
+3
+00:00:12,100 --> 00:00:18,400
+Average speed is distance over time.
+
+4
+00:00:18,500 --> 00:00:24,800
+115 divided by 15.
+
+5
+00:00:24,900 --> 00:00:31,200
+That is 7.7 metres per second.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: use the total time.
+

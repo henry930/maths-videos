@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Look for a right-angled triangle inside the solid.
+
+2
+00:00:06,500 --> 00:00:12,800
+The space diagonal: d squared is l squared plus w squared plus h squared.
+
+3
+00:00:12,900 --> 00:00:19,200
+Or use Pythagoras twice.
+
+4
+00:00:19,300 --> 00:00:25,600
+For the angle with the base, use the base diagonal.
+
+5
+00:00:25,700 --> 00:00:32,000
+Then use sine, cosine or tangent.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: sketch each triangle separately.
+

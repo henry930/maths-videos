@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a tangent.
+
+2
+00:00:04,700 --> 00:00:13,000
+P A is a tangent. Angle A O P is 64. Find angle A P O.
+
+3
+00:00:13,100 --> 00:00:19,400
+The tangent meets the radius at 90.
+
+4
+00:00:19,500 --> 00:00:25,800
+Triangle angles: 180 minus 90 minus 64.
+
+5
+00:00:25,900 --> 00:00:31,200
+So angle A P O is 26 degrees.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: tangent and radius make 90.
+

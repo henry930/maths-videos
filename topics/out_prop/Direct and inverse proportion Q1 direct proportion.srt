@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, direct proportion.
+
+2
+00:00:04,700 --> 00:00:13,000
+y is proportional to x. y is 12 when x is 4. Find y when x is 10.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write y equals k x, and substitute.
+
+4
+00:00:19,500 --> 00:00:25,800
+12 equals 4 k, so k is 3.
+
+5
+00:00:25,900 --> 00:00:31,200
+When x is 10, y is 30.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: find k first.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: parallel vectors.
+
+2
+00:00:04,700 --> 00:00:12,000
+(4, k) is parallel to (6, 9). Find k.
+
+3
+00:00:12,100 --> 00:00:18,400
+Parallel means one is a multiple of the other.
+
+4
+00:00:18,500 --> 00:00:24,800
+Top row: 4 = 6λ, so λ = 2/3.
+
+5
+00:00:24,900 --> 00:00:31,200
+Bottom row: k = 9 × 2/3 = 6.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: parallel means multiples.
+

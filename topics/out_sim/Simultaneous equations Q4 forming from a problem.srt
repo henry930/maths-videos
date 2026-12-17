@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: simultaneous equations in words.
+
+2
+00:00:04,700 --> 00:00:12,000
+Three pens and two pencils cost £4.10. One pen and four pencils cost £2.70.
+
+3
+00:00:12,100 --> 00:00:19,400
+Let p be a pen and q a pencil: write both equations.
+
+4
+00:00:19,500 --> 00:00:26,800
+Multiply equation 1 by 2: 6p + 4q = 8.20.
+
+5
+00:00:26,900 --> 00:00:33,800
+Subtract equation 2: 5p = 5.50, so p = 1.10.
+
+6
+00:00:33,900 --> 00:00:40,200
+Substitute: q = 0.40.
+
+7
+00:00:40,300 --> 00:00:46,600
+Check: 3.30 + 0.80 = 4.10.
+
+8
+00:00:46,700 --> 00:00:52,200
+Examiner tip: give the cost with units.
+

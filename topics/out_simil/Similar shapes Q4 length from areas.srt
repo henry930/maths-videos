@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: length from areas.
+
+2
+00:00:04,700 --> 00:00:13,000
+Areas 18 and 50, a small side is 6. Find the large side.
+
+3
+00:00:13,100 --> 00:00:19,400
+The area factor is 50 over 18, which is 25 over 9.
+
+4
+00:00:19,500 --> 00:00:25,800
+Square root for length: 5 over 3.
+
+5
+00:00:25,900 --> 00:00:31,200
+6 times 5 over 3 is 10 centimetres.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: square root for lengths.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now fractional indices.
+
+2
+00:00:04,700 --> 00:00:11,000
+Work out 8^(2/3) and 25^(3/2).
+
+3
+00:00:11,100 --> 00:00:17,400
+The denominator 3 means cube root: the cube root of 8 is 2.
+
+4
+00:00:17,500 --> 00:00:23,000
+The numerator 2 means square it: 2^2 = 4.
+
+5
+00:00:23,100 --> 00:00:29,400
+Part (b): the denominator 2 means square root: 5.
+
+6
+00:00:29,500 --> 00:00:35,800
+The numerator 3 means cube it: 5^3 = 125.
+
+7
+00:00:35,900 --> 00:00:41,400
+Examiner tip: take the root first.
+

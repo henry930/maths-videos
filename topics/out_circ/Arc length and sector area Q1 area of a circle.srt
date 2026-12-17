@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the area of a circle.
+
+2
+00:00:04,700 --> 00:00:11,000
+Radius 6 cm. Find the area in terms of pi.
+
+3
+00:00:11,100 --> 00:00:17,400
+Area is pi r squared: pi times 6 squared.
+
+4
+00:00:17,500 --> 00:00:22,800
+6 squared is 36, so 36 pi.
+
+5
+00:00:22,900 --> 00:00:28,200
+The units are square centimetres.
+
+6
+00:00:28,300 --> 00:00:33,800
+Examiner tip: leave pi in the answer.
+

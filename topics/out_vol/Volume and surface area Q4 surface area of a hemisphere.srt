@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: surface area of a hemisphere.
+
+2
+00:00:04,700 --> 00:00:13,000
+A solid hemisphere has radius 6 cm. Find the total surface area.
+
+3
+00:00:13,100 --> 00:00:19,400
+The curved part is half a sphere: 72 pi.
+
+4
+00:00:19,500 --> 00:00:25,800
+Add the flat circle: 36 pi.
+
+5
+00:00:25,900 --> 00:00:32,200
+The total is 108 pi.
+
+6
+00:00:32,300 --> 00:00:37,600
+That is 339 square centimetres.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: include the flat face.
+

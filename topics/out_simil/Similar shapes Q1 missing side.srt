@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a missing side in similar triangles.
+
+2
+00:00:04,700 --> 00:00:13,000
+AB is 6, DE is 9, BC is 8. Find EF.
+
+3
+00:00:13,100 --> 00:00:19,400
+The scale factor is 9 over 6, which is 1.5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Multiply BC by 1.5.
+
+5
+00:00:25,900 --> 00:00:31,200
+So EF is 12 centimetres.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: new over old.
+

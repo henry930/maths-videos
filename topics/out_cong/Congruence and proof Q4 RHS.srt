@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, the R H S condition.
+
+2
+00:00:04,700 --> 00:00:14,000
+Two right-angled triangles share hypotenuse 13 and a side of 5.
+
+3
+00:00:14,100 --> 00:00:20,400
+Each has a right angle, hypotenuse 13, and side 5.
+
+4
+00:00:20,500 --> 00:00:26,800
+That is R H S, so they are congruent.
+
+5
+00:00:26,900 --> 00:00:32,400
+Examiner tip: R H S needs a right angle.
+

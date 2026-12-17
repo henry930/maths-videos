@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a formula with a square in it.
+
+2
+00:00:04,700 --> 00:00:10,000
+Make r the subject of A = πr².
+
+3
+00:00:10,100 --> 00:00:16,000
+First divide both sides by π, so r² is on its own.
+
+4
+00:00:16,100 --> 00:00:22,200
+Now undo the square: take the square root of both sides.
+
+5
+00:00:22,300 --> 00:00:28,200
+A radius can't be negative, so take the positive root.
+
+6
+00:00:28,300 --> 00:00:34,600
+Check: r = 2 gives A = 4π, and √4 = 2.
+
+7
+00:00:34,700 --> 00:00:40,200
+Examiner tip: undo a square with a square root.
+
+8
+00:00:40,300 --> 00:00:44,400
+And undo a square root by squaring.
+

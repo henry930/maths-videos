@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now three brackets.
+
+2
+00:00:04,700 --> 00:00:11,000
+Expand x plus 2, x plus 3, x minus 1.
+
+3
+00:00:11,100 --> 00:00:17,400
+First two brackets: x squared plus 5 x plus 6.
+
+4
+00:00:17,500 --> 00:00:23,800
+Multiply by x minus 1.
+
+5
+00:00:23,900 --> 00:00:30,200
+Collect: x cubed plus 4 x squared plus x minus 6.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: two brackets first.
+

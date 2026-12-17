@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an estimated mean.
+
+2
+00:00:04,700 --> 00:00:12,000
+Three classes with frequencies 4, 6 and 10. Estimate the mean.
+
+3
+00:00:12,100 --> 00:00:18,400
+The midpoints are 5, 15 and 25.
+
+4
+00:00:18,500 --> 00:00:24,800
+Multiply by frequency: 20, 90 and 250.
+
+5
+00:00:24,900 --> 00:00:30,200
+Total frequency is 20.
+
+6
+00:00:30,300 --> 00:00:36,600
+360 over 20 gives an estimate of 18.
+
+7
+00:00:36,700 --> 00:00:42,200
+Examiner tip: call it an estimate.
+

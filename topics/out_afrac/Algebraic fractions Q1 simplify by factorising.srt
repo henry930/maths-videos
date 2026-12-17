@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Let's simplify an algebraic fraction.
+
+2
+00:00:04,700 --> 00:00:11,000
+Simplify (x² + 5x + 6)/(x² − 4).
+
+3
+00:00:11,100 --> 00:00:17,400
+Factorise the numerator: (x + 2)(x + 3).
+
+4
+00:00:17,500 --> 00:00:24,400
+The denominator is a difference of squares: (x − 2)(x + 2).
+
+5
+00:00:24,500 --> 00:00:30,800
+Cancel the common bracket (x + 2).
+
+6
+00:00:30,900 --> 00:00:36,400
+The answer is (x + 3)/(x − 2).
+
+7
+00:00:36,500 --> 00:00:43,297
+Check with x = 3: the original is 30/5 = 6, and 6/1 = 6.
+
+8
+00:00:43,397 --> 00:00:48,697
+Examiner tip: cancel whole brackets only.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+To add or subtract, use a common denominator.
+
+2
+00:00:06,500 --> 00:00:12,800
+To multiply, multiply tops and multiply bottoms.
+
+3
+00:00:12,900 --> 00:00:19,200
+To divide, flip the second fraction and multiply.
+
+4
+00:00:19,300 --> 00:00:26,600
+Turn mixed numbers into improper fractions first.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: cancel before multiplying.
+

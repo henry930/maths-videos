@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now checking a point.
+
+2
+00:00:04,700 --> 00:00:12,000
+Is 5, 12 on the circle x squared plus y squared equals 169?
+
+3
+00:00:12,100 --> 00:00:18,400
+5 squared plus 12 squared is 25 plus 144.
+
+4
+00:00:18,500 --> 00:00:24,800
+That equals 169.
+
+5
+00:00:24,900 --> 00:00:30,200
+So yes, the point is on the circle.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: finish with a conclusion.
+

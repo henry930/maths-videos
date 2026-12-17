@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now finding an angle.
+
+2
+00:00:04,700 --> 00:00:11,000
+Opposite 5 cm, hypotenuse 9 cm. Find the angle θ.
+
+3
+00:00:11,100 --> 00:00:17,400
+O and H, so sin θ = 5/9.
+
+4
+00:00:17,500 --> 00:00:23,800
+Use inverse sine: θ = sin⁻^1(5/9).
+
+5
+00:00:23,900 --> 00:00:30,200
+The calculator gives 33.749 degrees.
+
+6
+00:00:30,300 --> 00:00:35,600
+So θ = 33.7°.
+
+7
+00:00:35,700 --> 00:00:41,200
+Examiner tip: give degrees to 1 decimal place.
+

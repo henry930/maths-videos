@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a numerator with a common factor.
+
+2
+00:00:04,700 --> 00:00:11,200
+Simplify (2x² − 8)/(x² + x − 6).
+
+3
+00:00:11,300 --> 00:00:18,600
+Take out 2 first: 2(x² − 4), then 2(x − 2)(x + 2).
+
+4
+00:00:18,700 --> 00:00:25,000
+Factorise the bottom: (x + 3)(x − 2).
+
+5
+00:00:25,100 --> 00:00:31,400
+Cancel the common bracket (x − 2).
+
+6
+00:00:31,500 --> 00:00:37,800
+The answer is 2(x + 2)/(x + 3).
+
+7
+00:00:37,900 --> 00:00:43,400
+Examiner tip: look for a common factor first.
+
+8
+00:00:43,500 --> 00:00:48,000
+The 2 stays, because it multiplies the whole top.
+

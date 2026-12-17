@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now build the table.
+
+2
+00:00:04,700 --> 00:00:13,000
+Frequencies are 5, 12, 18, 10, 5. Find the cumulative frequencies.
+
+3
+00:00:13,100 --> 00:00:19,400
+Keep adding: 5, 17, 35.
+
+4
+00:00:19,500 --> 00:00:25,800
+Then 45 and 50.
+
+5
+00:00:25,900 --> 00:00:32,200
+Plot each at the upper class bound.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: last value equals the total.
+

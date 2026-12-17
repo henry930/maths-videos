@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,800
+Now the hard case: x appears twice.
+
+2
+00:00:04,900 --> 00:00:11,200
+Make x the subject of y = (x + 3)/(x − 2).
+
+3
+00:00:11,300 --> 00:00:17,600
+Multiply both sides by (x − 2) to remove the fraction.
+
+4
+00:00:17,700 --> 00:00:23,000
+Expand the bracket: xy − 2y = x + 3.
+
+5
+00:00:23,100 --> 00:00:30,000
+Collect the x terms on the left, and the others on the right.
+
+6
+00:00:30,100 --> 00:00:36,400
+Factorise the left side: x(y − 1).
+
+7
+00:00:36,500 --> 00:00:42,800
+Divide by (y − 1): x = (2y + 3)/(y − 1).
+
+8
+00:00:42,900 --> 00:00:48,400
+Examiner tip: get every x term on the same side first.
+
+9
+00:00:48,500 --> 00:00:52,800
+Then factorise, so x appears only once.
+

@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now one with negative numbers, and a decimal answer.
+
+2
+00:00:04,700 --> 00:00:11,000
+Solve 3x² − 5x − 4 = 0. Give your answers to 2 decimal places.
+
+3
+00:00:11,100 --> 00:00:17,897
+Write down a, b and c, with their signs: a is 3, b is −5, c is −4.
+
+4
+00:00:17,997 --> 00:00:29,966
+Substitute, putting every negative number in brackets.
+
+5
+00:00:30,066 --> 00:00:38,241
+Careful: (−5)² is plus 25, and −4 × 3 × (−4) is plus 48. So 25 plus 48.
+
+6
+00:00:38,341 --> 00:00:42,841
+That makes 73, so the root is the square root of 73.
+
+7
+00:00:42,941 --> 00:00:49,241
+Plus gives 13.544 over 6, which is 2.26 to 2 decimal places.
+
+8
+00:00:49,341 --> 00:00:54,841
+Minus gives −3.544 over 6, which is −0.59.
+
+9
+00:00:54,941 --> 00:01:00,241
+The graph agrees: the curve crosses the x-axis at these two points.
+
+10
+00:01:00,341 --> 00:01:05,241
+Examiner tip: put negative numbers in brackets when you substitute.
+
+11
+00:01:05,341 --> 00:01:09,641
+That avoids the classic sign error under the root.
+

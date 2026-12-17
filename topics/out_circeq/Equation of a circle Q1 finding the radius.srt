@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the radius from an equation.
+
+2
+00:00:04,700 --> 00:00:11,000
+x squared plus y squared is 49. Write down the radius.
+
+3
+00:00:11,100 --> 00:00:17,400
+The right side is r squared, so r squared is 49.
+
+4
+00:00:17,500 --> 00:00:22,800
+The radius is 7.
+
+5
+00:00:22,900 --> 00:00:28,400
+Examiner tip: do not give 49.
+

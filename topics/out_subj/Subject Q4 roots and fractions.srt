@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a root inside a formula.
+
+2
+00:00:04,700 --> 00:00:12,000
+T = 2π√(l/g). Make l the subject of the formula.
+
+3
+00:00:12,100 --> 00:00:18,400
+First divide both sides by 2π, to isolate the root.
+
+4
+00:00:18,500 --> 00:00:24,800
+Now square both sides, to remove the square root.
+
+5
+00:00:24,900 --> 00:00:30,800
+Multiply both sides by g, so l is on its own.
+
+6
+00:00:30,900 --> 00:00:36,200
+So l = gT²/4π².
+
+7
+00:00:36,300 --> 00:00:42,600
+Check: l = 1 and g = 9.8 give T ≈ 2.01.
+
+8
+00:00:42,700 --> 00:00:48,000
+Examiner tip: isolate the root before you square.
+
+9
+00:00:48,100 --> 00:00:52,400
+Squaring too early gives a messy expression.
+

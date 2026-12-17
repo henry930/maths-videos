@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: inverse square.
+
+2
+00:00:04,700 --> 00:00:13,000
+y is inversely proportional to x squared. y is 2 when x is 3. Find y when x is 6.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write y equals k over x squared.
+
+4
+00:00:19,500 --> 00:00:25,800
+2 equals k over 9, so k is 18.
+
+5
+00:00:25,900 --> 00:00:32,200
+When x is 6: 18 over 36, which is 0.5.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: doubling x divides y by 4.
+

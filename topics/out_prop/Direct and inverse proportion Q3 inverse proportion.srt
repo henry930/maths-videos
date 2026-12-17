@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now inverse proportion.
+
+2
+00:00:04,700 --> 00:00:13,000
+y is inversely proportional to x. y is 6 when x is 4. Find x when y is 8.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write y equals k over x.
+
+4
+00:00:19,500 --> 00:00:25,800
+6 equals k over 4, so k is 24.
+
+5
+00:00:25,900 --> 00:00:32,200
+8 equals 24 over x, so x is 3.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: bigger y, smaller x.
+

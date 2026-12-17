@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: set notation.
+
+2
+00:00:04,700 --> 00:00:13,000
+A is 1 to 6, B is 2, 4, 6, 8. Find the intersection and the size of the union.
+
+3
+00:00:13,100 --> 00:00:19,400
+In both sets: 2, 4 and 6.
+
+4
+00:00:19,500 --> 00:00:25,800
+The union lists 1 to 6, then 8.
+
+5
+00:00:25,900 --> 00:00:31,200
+That is 7 elements.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: no repeats in a union.
+

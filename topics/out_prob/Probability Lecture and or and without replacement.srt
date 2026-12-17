@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: probability with two events.
+
+2
+00:00:05,500 --> 00:00:11,800
+A bag has 3 red and 7 blue counters.
+
+3
+00:00:11,900 --> 00:00:18,800
+With replacement, the second pick has the same chances.
+
+4
+00:00:18,900 --> 00:00:26,200
+Both red: 3/10 × 3/10 = 9/100.
+
+5
+00:00:26,300 --> 00:00:34,476
+Without replacement, only 9 counters remain, and 2 are red.
+
+6
+00:00:34,576 --> 00:00:40,876
+For AND, multiply along the branches.
+
+7
+00:00:40,976 --> 00:00:47,276
+For OR, add the separate outcomes.
+
+8
+00:00:47,376 --> 00:00:52,876
+Examiner tip: without replacement, change the bottom number.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a reverse fraction problem.
+
+2
+00:00:04,700 --> 00:00:13,000
+Priya spends two fifths and has 36 pounds left. What did she start with?
+
+3
+00:00:13,100 --> 00:00:19,400
+She has three fifths left.
+
+4
+00:00:19,500 --> 00:00:25,800
+Three fifths is 36, so one fifth is 12.
+
+5
+00:00:25,900 --> 00:00:32,200
+Five fifths is 60 pounds.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: one part first.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: histograms.
+
+2
+00:00:04,700 --> 00:00:13,000
+Bar from 30 to 35 has height 4.8. Find the frequency.
+
+3
+00:00:13,100 --> 00:00:19,400
+The class width is 5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Frequency is density times width.
+
+5
+00:00:25,900 --> 00:00:31,200
+4.8 times 5 is 24.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: area of the bar is frequency.
+

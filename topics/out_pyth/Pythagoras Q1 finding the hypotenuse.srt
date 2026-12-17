@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, finding the hypotenuse.
+
+2
+00:00:04,700 --> 00:00:11,000
+Short sides 6 cm and 8 cm. Find the hypotenuse.
+
+3
+00:00:11,100 --> 00:00:17,400
+Add the squares: c^2 = 6^2 + 8^2.
+
+4
+00:00:17,500 --> 00:00:23,000
+That is 36 + 64 = 100.
+
+5
+00:00:23,100 --> 00:00:28,400
+Take the square root: 10 cm.
+
+6
+00:00:28,500 --> 00:00:34,600
+Sense check: 10 is longer than 8.
+
+7
+00:00:34,700 --> 00:00:40,200
+Examiner tip: include the units.
+

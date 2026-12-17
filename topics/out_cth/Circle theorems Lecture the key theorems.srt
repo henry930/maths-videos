@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+The angle at the centre is twice the angle at the edge.
+
+2
+00:00:06,500 --> 00:00:12,800
+An angle in a semicircle is 90 degrees.
+
+3
+00:00:12,900 --> 00:00:20,200
+Opposite angles of a cyclic quadrilateral add to 180.
+
+4
+00:00:20,300 --> 00:00:27,600
+A tangent meets the radius at 90 degrees.
+
+5
+00:00:27,700 --> 00:00:33,200
+Examiner tip: use the exact wording.
+

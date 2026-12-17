@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the volume of a sphere.
+
+2
+00:00:04,700 --> 00:00:11,000
+Radius 5 cm. Find the volume.
+
+3
+00:00:11,100 --> 00:00:17,400
+Volume is four thirds pi r cubed.
+
+4
+00:00:17,500 --> 00:00:23,800
+5 cubed is 125, so 500 pi over 3.
+
+5
+00:00:23,900 --> 00:00:29,200
+That is 524 cubic centimetres.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: cube only the radius.
+

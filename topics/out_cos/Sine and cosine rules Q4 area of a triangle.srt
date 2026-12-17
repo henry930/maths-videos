@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: the area of a triangle.
+
+2
+00:00:04,700 --> 00:00:12,000
+Two sides 10 cm and 12 cm, with 40° between them. Find the area.
+
+3
+00:00:12,100 --> 00:00:18,400
+Use area = half a b sine C.
+
+4
+00:00:18,500 --> 00:00:24,800
+Substitute: half × 10 × 12 × sin 40°.
+
+5
+00:00:24,900 --> 00:00:30,400
+That is 38.57, so 38.6 cm^2.
+
+6
+00:00:30,500 --> 00:00:36,000
+Examiner tip: area units are squared.
+

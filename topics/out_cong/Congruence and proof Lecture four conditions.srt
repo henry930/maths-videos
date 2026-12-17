@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Congruent shapes are identical in size and shape.
+
+2
+00:00:06,500 --> 00:00:12,800
+SAS: two sides and the angle between them.
+
+3
+00:00:12,900 --> 00:00:19,200
+ASA: two angles and a side.
+
+4
+00:00:19,300 --> 00:00:25,600
+RHS: right angle, hypotenuse, and one side.
+
+5
+00:00:25,700 --> 00:00:33,000
+Three angles alone, or two sides and a non-included angle, are not enough.
+
+6
+00:00:33,100 --> 00:00:38,600
+Examiner tip: give a reason for each fact.
+

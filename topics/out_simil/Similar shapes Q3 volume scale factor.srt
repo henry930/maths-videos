@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a volume scale factor.
+
+2
+00:00:04,700 --> 00:00:13,000
+Heights 4 and 6, small volume 80. Find the large volume.
+
+3
+00:00:13,100 --> 00:00:19,400
+The length factor is 6 over 4, which is 1.5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Cube it for volume: 3.375.
+
+5
+00:00:25,900 --> 00:00:31,200
+80 times 3.375 is 270 cubic centimetres.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: cube for volume.
+

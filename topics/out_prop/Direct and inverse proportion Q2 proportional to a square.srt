@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now proportional to a square.
+
+2
+00:00:04,700 --> 00:00:13,000
+y is proportional to x squared. y is 20 when x is 2. Find y when x is 3.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write y equals k x squared.
+
+4
+00:00:19,500 --> 00:00:25,800
+20 equals 4 k, so k is 5.
+
+5
+00:00:25,900 --> 00:00:31,200
+When x is 3, y is 45.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: square x first.
+

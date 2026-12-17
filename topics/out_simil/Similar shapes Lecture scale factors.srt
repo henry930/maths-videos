@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Similar shapes have a scale factor k between lengths.
+
+2
+00:00:06,500 --> 00:00:11,800
+Lengths multiply by k.
+
+3
+00:00:11,900 --> 00:00:17,200
+Areas multiply by k squared.
+
+4
+00:00:17,300 --> 00:00:22,600
+Volumes multiply by k cubed.
+
+5
+00:00:22,700 --> 00:00:30,000
+Going backwards, take a square root or a cube root.
+
+6
+00:00:30,100 --> 00:00:35,600
+Examiner tip: square root for lengths from areas.
+

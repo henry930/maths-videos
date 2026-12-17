@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the cosine rule for a side.
+
+2
+00:00:04,700 --> 00:00:11,000
+b = 7 cm, c = 9 cm, angle A = 60°. Find a.
+
+3
+00:00:11,100 --> 00:00:17,400
+Two sides and the angle between: cosine rule.
+
+4
+00:00:17,500 --> 00:00:24,800
+a^2 = 7^2 + 9^2 − 2 × 7 × 9 × cos 60°.
+
+5
+00:00:24,900 --> 00:00:31,200
+That is 130 − 63 = 67.
+
+6
+00:00:31,300 --> 00:00:37,600
+So a = √67 = 8.19 cm.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: finish the right side before the root.
+

@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:04,828
+Now 2x² at the front, and a ≤ sign.
+
+2
+00:00:04,928 --> 00:00:10,428
+Solve 2x² − x − 6 ≤ 0.
+
+3
+00:00:10,528 --> 00:00:17,828
+Factorise 2x² − x − 6 = 0: (2x + 3)(x − 2) = 0.
+
+4
+00:00:17,928 --> 00:00:23,228
+So x = −3/2, or x = 2.
+
+5
+00:00:23,328 --> 00:00:28,228
+Sketch a U-shape through −3/2 and 2.
+
+6
+00:00:28,328 --> 00:00:35,228
+Less than or equal to 0: on or below the axis, between the roots.
+
+7
+00:00:35,328 --> 00:00:44,538
+Include the roots: −3/2 ≤ x ≤ 2.
+
+8
+00:00:44,638 --> 00:00:51,138
+On the graph, the curve is on or below the axis from −3/2 to 2.
+
+9
+00:00:51,238 --> 00:00:56,538
+Examiner tip: the ≤ sign means the roots are included.
+
+10
+00:00:56,638 --> 00:01:00,738
+A strict < sign would leave them out.
+

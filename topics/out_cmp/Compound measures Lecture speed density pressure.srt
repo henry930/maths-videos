@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+Speed is distance divided by time.
+
+2
+00:00:06,500 --> 00:00:12,800
+Density is mass divided by volume.
+
+3
+00:00:12,900 --> 00:00:19,200
+Pressure is force divided by area.
+
+4
+00:00:19,300 --> 00:00:26,600
+To change km per hour into metres per second, times 1000, divide by 3600.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: write the units.
+

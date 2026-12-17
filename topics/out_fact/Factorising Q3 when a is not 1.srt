@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:04,828
+When the number in front of x² isn't 1, we split the middle term.
+
+2
+00:00:04,928 --> 00:00:10,228
+Solve 2x² + 5x − 3 = 0.
+
+3
+00:00:10,328 --> 00:00:19,538
+Multiply a by c: 2 times −3 is −6. Find two numbers that multiply to −6 and add to 5: 6 and −1.
+
+4
+00:00:19,638 --> 00:00:25,538
+Split the middle term: 5x becomes 6x minus x.
+
+5
+00:00:25,638 --> 00:00:32,938
+Factorise in pairs: 2x(x + 3), and −1(x + 3). The brackets match.
+
+6
+00:00:33,038 --> 00:00:38,338
+So it factorises as (2x − 1)(x + 3).
+
+7
+00:00:38,438 --> 00:00:45,924
+Either 2x − 1 = 0, giving x = 1/2, or x + 3 = 0, giving x = −3.
+
+8
+00:00:46,024 --> 00:00:51,324
+The graph crosses the axis at −3 and one half.
+
+9
+00:00:51,424 --> 00:00:56,924
+Examiner tip: the two brackets must match after you factorise in pairs.
+
+10
+00:00:57,024 --> 00:01:01,124
+If they don't, recheck your pair of numbers.
+

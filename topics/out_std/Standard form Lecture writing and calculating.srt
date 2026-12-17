@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,000
+Today: standard form.
+
+2
+00:00:05,100 --> 00:00:12,586
+A number in standard form is A × 10^n, with A from 1 up to 10.
+
+3
+00:00:12,686 --> 00:00:18,986
+45 000 is 4.5 × 10^4: the point moves four places.
+
+4
+00:00:19,086 --> 00:00:25,986
+A small number has a negative power: 0.0032 is 3.2 × 10^−3.
+
+5
+00:00:26,086 --> 00:00:32,986
+To multiply, multiply the numbers and add the powers.
+
+6
+00:00:33,086 --> 00:00:39,193
+2 × 3 = 6, and 3 + 5 = 8, so 6 × 10^8.
+
+7
+00:00:39,293 --> 00:00:48,503
+To divide, divide the numbers and subtract the powers: 2 × 10^4.
+
+8
+00:00:48,603 --> 00:00:54,103
+Examiner tip: check A is between 1 and 10.
+

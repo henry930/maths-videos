@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: successive percentage changes.
+
+2
+00:00:04,700 --> 00:00:13,566
+A car worth £18 000 loses 20%, then 15%. Find the value and the overall decrease.
+
+3
+00:00:13,666 --> 00:00:19,966
+Year 1: multiply by 0.8, giving £14 400.
+
+4
+00:00:20,066 --> 00:00:26,366
+Year 2: multiply by 0.85.
+
+5
+00:00:26,466 --> 00:00:31,766
+The value is £12 240.
+
+6
+00:00:31,866 --> 00:00:38,166
+The fall is 18 000 − 12 240 = 5760.
+
+7
+00:00:38,266 --> 00:00:44,566
+As a fraction of the original: 5760 ÷ 18 000 = 32%.
+
+8
+00:00:44,666 --> 00:00:50,166
+Examiner tip: it is not 35%.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now, a tangent.
+
+2
+00:00:04,700 --> 00:00:14,000
+The tangent at t equals 3 passes through 1, 2 and 5, 10. Estimate and interpret.
+
+3
+00:00:14,100 --> 00:00:20,400
+Rise over run: 10 minus 2, over 5 minus 1.
+
+4
+00:00:20,500 --> 00:00:26,800
+That is 8 over 4, which is 2.
+
+5
+00:00:26,900 --> 00:00:33,200
+So the acceleration is about 2 metres per second squared.
+
+6
+00:00:33,300 --> 00:00:38,800
+Examiner tip: state the meaning and units.
+

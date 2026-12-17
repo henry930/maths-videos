@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the sine rule for a side.
+
+2
+00:00:04,700 --> 00:00:11,000
+A = 40°, B = 65°, a = 8 cm. Find b.
+
+3
+00:00:11,100 --> 00:00:17,400
+We know the pair a and A, so use the sine rule.
+
+4
+00:00:17,500 --> 00:00:23,800
+b over sin 65° equals 8 over sin 40°.
+
+5
+00:00:23,900 --> 00:00:30,200
+Multiply by sin 65°: b = 8 sin 65° ÷ sin 40°.
+
+6
+00:00:30,300 --> 00:00:35,600
+So b is 11.3 cm.
+
+7
+00:00:35,700 --> 00:00:41,200
+Examiner tip: put the unknown on top.
+

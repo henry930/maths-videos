@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: percentages from the graph.
+
+2
+00:00:04,700 --> 00:00:13,000
+60 runners; 45 finished in under 30 minutes. What percentage took longer?
+
+3
+00:00:13,100 --> 00:00:19,400
+60 minus 45 is 15 runners.
+
+4
+00:00:19,500 --> 00:00:25,800
+15 out of 60, times 100.
+
+5
+00:00:25,900 --> 00:00:32,200
+That is 25 percent.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: subtract from the total first.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+A harder one: x appears twice.
+
+2
+00:00:04,700 --> 00:00:12,000
+Make x the subject of y equals x plus 1 over x minus 2.
+
+3
+00:00:12,100 --> 00:00:18,400
+Multiply both sides by x minus 2.
+
+4
+00:00:18,500 --> 00:00:24,800
+Collect the x terms on the left.
+
+5
+00:00:24,900 --> 00:00:31,200
+Factorise: x times y minus 1.
+
+6
+00:00:31,300 --> 00:00:37,600
+Divide: x is 2 y plus 1 over y minus 1.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: all the x terms together.
+

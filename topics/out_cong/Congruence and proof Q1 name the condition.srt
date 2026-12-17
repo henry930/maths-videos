@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, naming the condition.
+
+2
+00:00:04,700 --> 00:00:14,000
+AB equals DE, BC equals EF, and angle B equals angle E.
+
+3
+00:00:14,100 --> 00:00:20,400
+Two sides and the angle between them are equal.
+
+4
+00:00:20,500 --> 00:00:26,800
+That is S A S, so they are congruent.
+
+5
+00:00:26,900 --> 00:00:32,400
+Examiner tip: the angle must be between.
+

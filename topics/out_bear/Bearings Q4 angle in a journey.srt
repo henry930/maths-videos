@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: an angle from bearings.
+
+2
+00:00:04,700 --> 00:00:13,000
+B from A is 125, C from B is 205. Find angle A B C.
+
+3
+00:00:13,100 --> 00:00:19,400
+The bearing of A from B is 125 plus 180.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 305 degrees.
+
+5
+00:00:25,900 --> 00:00:32,200
+Angle ABC is 305 minus 205.
+
+6
+00:00:32,300 --> 00:00:37,600
+So angle ABC is 100 degrees.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: sketch it.
+

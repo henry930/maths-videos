@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an angle.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the angle between the space diagonal and the base.
+
+3
+00:00:13,100 --> 00:00:19,400
+The base diagonal is 5 centimetres.
+
+4
+00:00:19,500 --> 00:00:25,800
+Tan theta is 12 over 5.
+
+5
+00:00:25,900 --> 00:00:32,200
+Use inverse tan.
+
+6
+00:00:32,300 --> 00:00:38,600
+Theta is 67.4 degrees.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: use the base diagonal.
+

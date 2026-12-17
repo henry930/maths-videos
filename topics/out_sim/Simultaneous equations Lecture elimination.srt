@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,200
+Today: simultaneous equations by elimination.
+
+2
+00:00:05,300 --> 00:00:11,600
+Solve 2x + y = 7 and x − y = 2.
+
+3
+00:00:11,700 --> 00:00:18,000
+The y terms are +y and −y, so they already match.
+
+4
+00:00:18,100 --> 00:00:24,400
+Different signs: add the equations. That gives 3x = 9.
+
+5
+00:00:24,500 --> 00:00:29,800
+So x = 3.
+
+6
+00:00:29,900 --> 00:00:36,600
+Substitute into equation 1: y = 7 − 6 = 1.
+
+7
+00:00:36,700 --> 00:00:43,000
+Check in both: 6 + 1 = 7, and 3 − 1 = 2.
+
+8
+00:00:43,100 --> 00:00:48,400
+Examiner tip: check in both equations.
+

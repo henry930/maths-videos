@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+A circle centred on the origin has equation x squared plus y squared equals r squared.
+
+2
+00:00:06,500 --> 00:00:12,800
+The right-hand side is r squared, so square root it.
+
+3
+00:00:12,900 --> 00:00:19,200
+A point is on the circle if it satisfies the equation.
+
+4
+00:00:19,300 --> 00:00:26,600
+A tangent is perpendicular to the radius.
+
+5
+00:00:26,700 --> 00:00:32,200
+Examiner tip: the right side is r squared.
+

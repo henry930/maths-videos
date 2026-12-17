@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Cumulative frequency is a running total.
+
+2
+00:00:06,500 --> 00:00:13,800
+The median is at n over 2; the quartiles at n over 4 and 3 n over 4.
+
+3
+00:00:13,900 --> 00:00:20,200
+The interquartile range is the upper quartile minus the lower.
+
+4
+00:00:20,300 --> 00:00:26,600
+A box plot shows five key values.
+
+5
+00:00:26,700 --> 00:00:33,000
+To compare, use an average and a spread.
+
+6
+00:00:33,100 --> 00:00:38,600
+Examiner tip: use the median and the IQR.
+

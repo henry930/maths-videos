@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, converting both ways.
+
+2
+00:00:04,700 --> 00:00:12,186
+(a) Write 560 000 in standard form. (b) Write 3.5 × 10^−4 as an ordinary number.
+
+3
+00:00:12,286 --> 00:00:18,586
+Put the point after the 5: A = 5.6.
+
+4
+00:00:18,686 --> 00:00:24,986
+It moved 5 places, so the answer is 5.6 × 10^5.
+
+5
+00:00:25,086 --> 00:00:31,986
+(b) 10^−4 means divide by 10 000.
+
+6
+00:00:32,086 --> 00:00:37,386
+3.5 ÷ 10 000 = 0.00035.
+
+7
+00:00:37,486 --> 00:00:43,586
+Check: 0.00035 × 10 000 = 3.5.
+
+8
+00:00:43,686 --> 00:00:49,186
+Examiner tip: large numbers positive power, small negative.
+

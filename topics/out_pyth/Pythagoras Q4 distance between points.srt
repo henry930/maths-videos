@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: distance between two points.
+
+2
+00:00:04,700 --> 00:00:11,000
+A is (1, 2) and B is (7, 10). Find AB.
+
+3
+00:00:11,100 --> 00:00:18,000
+Across: 7 − 1 = 6. Up: 10 − 2 = 8.
+
+4
+00:00:18,100 --> 00:00:24,400
+These are the short sides: AB^2 = 6^2 + 8^2 = 100.
+
+5
+00:00:24,500 --> 00:00:29,800
+So AB = 10.
+
+6
+00:00:29,900 --> 00:00:35,400
+Examiner tip: sketch the triangle between the points.
+

@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a surd expression on the bottom.
+
+2
+00:00:04,700 --> 00:00:11,600
+Rationalise the denominator of 4 over 3 − √5.
+
+3
+00:00:11,700 --> 00:00:19,000
+Multiply top and bottom by the conjugate: 3 + √5.
+
+4
+00:00:19,100 --> 00:00:26,600
+The bottom is (3 − √5)(3 + √5), which is 9 − 5.
+
+5
+00:00:26,700 --> 00:00:32,200
+That's 4, so we have 4(3 + √5) over 4.
+
+6
+00:00:32,300 --> 00:00:37,600
+The 4s cancel, leaving 3 + √5.
+
+7
+00:00:37,700 --> 00:00:43,600
+Examiner tip: change the middle sign to get the conjugate.
+
+8
+00:00:43,700 --> 00:00:48,200
+The surds cancel on the bottom every time.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,400
+Sine of 30 and cosine of 60 are both one half.
+
+2
+00:00:07,500 --> 00:00:14,800
+Sine of 60 and cosine of 30 are both root 3 over 2.
+
+3
+00:00:14,900 --> 00:00:21,200
+At 45 degrees, sine and cosine are root 2 over 2.
+
+4
+00:00:21,300 --> 00:00:28,600
+Tangent is sine divided by cosine.
+
+5
+00:00:28,700 --> 00:00:34,200
+Examiner tip: tan is sin over cos.
+

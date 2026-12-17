@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, reading a graph.
+
+2
+00:00:04,700 --> 00:00:13,000
+There are 80 students. Readings at 20, 40 and 60 are 41, 52, 63.
+
+3
+00:00:13,100 --> 00:00:19,400
+The median is the 40th value: 52 minutes.
+
+4
+00:00:19,500 --> 00:00:25,800
+Lower quartile 41, upper quartile 63.
+
+5
+00:00:25,900 --> 00:00:32,200
+IQR is 63 minus 41, which is 22.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: IQR is a spread, not a quartile.
+

@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,800
+First, simplifying surds and adding them.
+
+2
+00:00:04,900 --> 00:00:11,200
+Write √72 + √8 in the form a√2.
+
+3
+00:00:11,300 --> 00:00:18,200
+Find a square factor of 72: 72 = 36 × 2, so √72 = 6√2.
+
+4
+00:00:18,300 --> 00:00:24,800
+Now √8: 8 = 4 × 2, so √8 = 2√2.
+
+5
+00:00:24,900 --> 00:00:31,007
+Both are multiples of √2, so we can add them: 6√2 + 2√2.
+
+6
+00:00:31,107 --> 00:00:36,007
+That makes 8√2.
+
+7
+00:00:36,107 --> 00:00:42,007
+Examiner tip: use the largest square factor you can find.
+
+8
+00:00:42,107 --> 00:00:46,607
+Otherwise you'll have to simplify again.
+

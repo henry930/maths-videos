@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the inverse of a function.
+
+2
+00:00:04,700 --> 00:00:11,000
+f(x) = (x + 5)/3. Find f−¹(x).
+
+3
+00:00:11,100 --> 00:00:17,000
+Multiply both sides by 3: 3y = x + 5.
+
+4
+00:00:17,100 --> 00:00:22,600
+Subtract 5 to make x the subject: x = 3y − 5.
+
+5
+00:00:22,700 --> 00:00:29,000
+Swap y for x: f−¹(x) = 3x − 5.
+
+6
+00:00:29,100 --> 00:00:35,400
+Check: f(4) = 3, and f−¹(3) = 4.
+
+7
+00:00:35,500 --> 00:00:40,800
+Examiner tip: finish by swapping y for x.
+
+8
+00:00:40,900 --> 00:00:45,200
+The inverse undoes the function.
+

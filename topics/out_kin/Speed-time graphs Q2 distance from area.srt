@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now distance from area.
+
+2
+00:00:04,700 --> 00:00:14,000
+Speed rises to 10 in 5 seconds, stays for 8, then falls to 0 in 2.
+
+3
+00:00:14,100 --> 00:00:20,400
+First triangle: half times 5 times 10, which is 25.
+
+4
+00:00:20,500 --> 00:00:26,800
+Rectangle: 8 times 10 is 80.
+
+5
+00:00:26,900 --> 00:00:33,200
+Last triangle is 10. The total is 115 metres.
+
+6
+00:00:33,300 --> 00:00:38,800
+Examiner tip: do each shape separately.
+

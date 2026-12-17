@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+A harder bearing.
+
+2
+00:00:04,700 --> 00:00:13,000
+Sail 8 east then 6 south. Find the bearing of the start from the ship.
+
+3
+00:00:13,100 --> 00:00:19,400
+The start is 8 west and 6 north.
+
+4
+00:00:19,500 --> 00:00:25,800
+Tan theta is 8 over 6, so theta is 53.1.
+
+5
+00:00:25,900 --> 00:00:32,200
+North-west, so subtract from 360.
+
+6
+00:00:32,300 --> 00:00:37,600
+That gives 307 degrees.
+
+7
+00:00:37,700 --> 00:00:43,200
+Examiner tip: north-west is 270 to 360.
+

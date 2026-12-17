@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now two repeating digits.
+
+2
+00:00:04,700 --> 00:00:12,000
+Write 0.4545 recurring as a fraction in its simplest form.
+
+3
+00:00:12,100 --> 00:00:18,400
+Two digits repeat, so multiply by 100.
+
+4
+00:00:18,500 --> 00:00:24,800
+Subtract: 99 x is 45.
+
+5
+00:00:24,900 --> 00:00:31,200
+45 over 99 simplifies to 5 over 11.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: always simplify.
+

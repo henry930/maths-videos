@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an equation with an unknown power.
+
+2
+00:00:04,700 --> 00:00:10,000
+Solve 4^(x + 1) = 32.
+
+3
+00:00:10,100 --> 00:00:16,400
+Write both sides as powers of 2: 4 is 2^2, and 32 is 2^5.
+
+4
+00:00:16,500 --> 00:00:22,000
+Replace 4 by 2^2: a power of a power.
+
+5
+00:00:22,100 --> 00:00:28,400
+Multiply the powers: 2(x + 1) is 2x + 2.
+
+6
+00:00:28,500 --> 00:00:34,800
+Same base, so the powers are equal: 2x + 2 = 5.
+
+7
+00:00:34,900 --> 00:00:40,000
+So x = 3/2.
+
+8
+00:00:40,100 --> 00:00:46,400
+Check: 4^(2.5) = 2^5 = 32.
+
+9
+00:00:46,500 --> 00:00:51,800
+Examiner tip: same base on both sides first.
+

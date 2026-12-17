@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: adding in a real context.
+
+2
+00:00:04,700 --> 00:00:13,221
+Town A has 3.2 × 10^5 people, town B has 4.5 × 10^4. Find the total.
+
+3
+00:00:13,321 --> 00:00:19,621
+The powers differ, so write them as ordinary numbers.
+
+4
+00:00:19,721 --> 00:00:25,221
+Town A: 3.2 × 10^5 = 320 000.
+
+5
+00:00:25,321 --> 00:00:30,821
+Town B: 4.5 × 10^4 = 45 000.
+
+6
+00:00:30,921 --> 00:00:36,421
+Add them: 365 000.
+
+7
+00:00:36,521 --> 00:00:42,821
+In standard form that is 3.65 × 10^5.
+
+8
+00:00:42,921 --> 00:00:48,421
+Examiner tip: powers must match before you add.
+

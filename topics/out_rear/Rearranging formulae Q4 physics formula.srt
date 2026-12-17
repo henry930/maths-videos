@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: a physics formula.
+
+2
+00:00:04,700 --> 00:00:12,000
+Make a the subject of s equals u t plus a half a t squared.
+
+3
+00:00:12,100 --> 00:00:18,400
+Subtract u t from both sides.
+
+4
+00:00:18,500 --> 00:00:24,800
+Multiply both sides by 2.
+
+5
+00:00:24,900 --> 00:00:31,200
+Divide by t squared.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: multiply the whole side by 2.
+

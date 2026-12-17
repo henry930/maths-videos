@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+On a speed-time graph, the gradient is the acceleration.
+
+2
+00:00:06,500 --> 00:00:12,800
+A flat line means constant speed.
+
+3
+00:00:12,900 --> 00:00:19,200
+The area under the graph is the distance travelled.
+
+4
+00:00:19,300 --> 00:00:26,600
+Average speed is total distance divided by total time.
+
+5
+00:00:26,700 --> 00:00:33,000
+A negative gradient means slowing down.
+
+6
+00:00:33,100 --> 00:00:38,600
+Examiner tip: split the area into shapes.
+

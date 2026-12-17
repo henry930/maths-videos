@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: conditional probability.
+
+2
+00:00:04,700 --> 00:00:13,000
+30 students: 18 football, 12 tennis, 5 both. Find P(neither), then P(football given tennis).
+
+3
+00:00:13,100 --> 00:00:20,000
+In either sport: 18 + 12 − 5 = 25, so 5 play neither.
+
+4
+00:00:20,100 --> 00:00:26,400
+P(neither) = 5/30 = 1/6.
+
+5
+00:00:26,500 --> 00:00:33,400
+Part (b): we know the student plays tennis, so the total is 12.
+
+6
+00:00:33,500 --> 00:00:39,800
+Of those 12, 5 also play football: 5/12.
+
+7
+00:00:39,900 --> 00:00:45,400
+Examiner tip: given tennis, the bottom is 12.
+

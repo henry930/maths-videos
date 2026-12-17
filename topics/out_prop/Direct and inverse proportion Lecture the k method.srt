@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Direct proportion: y equals k times x.
+
+2
+00:00:06,500 --> 00:00:12,800
+Direct with a square: y equals k x squared.
+
+3
+00:00:12,900 --> 00:00:19,200
+Inverse proportion: y equals k over x.
+
+4
+00:00:19,300 --> 00:00:25,600
+Inverse square: y equals k over x squared.
+
+5
+00:00:25,700 --> 00:00:32,000
+Always use the known values to find k first.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: find k first.
+

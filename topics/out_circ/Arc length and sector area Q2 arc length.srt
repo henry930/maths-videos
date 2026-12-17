@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now arc length.
+
+2
+00:00:04,700 --> 00:00:12,000
+Radius 9 cm, angle 80 degrees. Find the arc length.
+
+3
+00:00:12,100 --> 00:00:18,400
+The fraction is 80 over 360.
+
+4
+00:00:18,500 --> 00:00:24,800
+The circumference is 18 pi.
+
+5
+00:00:24,900 --> 00:00:31,200
+Multiplying gives 4 pi.
+
+6
+00:00:31,300 --> 00:00:36,600
+That is 12.6 centimetres.
+
+7
+00:00:36,700 --> 00:00:42,200
+Examiner tip: an arc length is in cm.
+

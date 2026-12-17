@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, finding a side.
+
+2
+00:00:04,700 --> 00:00:11,000
+Hypotenuse 12 cm, angle 35°. Find the opposite side.
+
+3
+00:00:11,100 --> 00:00:17,400
+We know H and want O, so use sine.
+
+4
+00:00:17,500 --> 00:00:23,800
+sin 35° = x/12.
+
+5
+00:00:23,900 --> 00:00:30,200
+Multiply by 12: x = 12 × sin 35°.
+
+6
+00:00:30,300 --> 00:00:36,600
+That is 6.88 cm, to 3 significant figures.
+
+7
+00:00:36,700 --> 00:00:42,200
+Examiner tip: write the equation first.
+

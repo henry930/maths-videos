@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, adding exact values.
+
+2
+00:00:04,700 --> 00:00:11,000
+Find the exact value of sin 30 plus cos 60.
+
+3
+00:00:11,100 --> 00:00:17,400
+Both are one half.
+
+4
+00:00:17,500 --> 00:00:22,800
+A half plus a half is 1.
+
+5
+00:00:22,900 --> 00:00:28,400
+Examiner tip: no decimals.
+

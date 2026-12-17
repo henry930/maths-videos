@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an area scale factor.
+
+2
+00:00:04,700 --> 00:00:13,000
+Lengths in ratio 2 to 5, small area 12. Find the large area.
+
+3
+00:00:13,100 --> 00:00:19,400
+The length factor is 5 over 2, which is 2.5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Square it for area: 6.25.
+
+5
+00:00:25,900 --> 00:00:31,200
+12 times 6.25 is 75 square centimetres.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: square for area.
+

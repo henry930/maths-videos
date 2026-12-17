@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:05,200
+Today: function notation, composites and inverses.
+
+2
+00:00:05,300 --> 00:00:11,200
+f(x) = 2x + 3. What is f(4)?
+
+3
+00:00:11,300 --> 00:00:17,400
+Put 4 in for x: 2 × 4 + 3 = 11.
+
+4
+00:00:17,500 --> 00:00:24,400
+A composite fg(x) means do g first, then f.
+
+5
+00:00:24,500 --> 00:00:32,676
+If g(x) = x², then fg(x) = f(x²) = 2x² + 3.
+
+6
+00:00:32,776 --> 00:00:39,276
+For the inverse, write y = 2x + 3.
+
+7
+00:00:39,376 --> 00:00:45,676
+Rearrange to make x the subject: x = (y − 3)/2.
+
+8
+00:00:45,776 --> 00:00:52,676
+Swap y for x: f−¹(x) = (x − 3)/2.
+
+9
+00:00:52,776 --> 00:00:58,276
+Examiner tip: fg(x) means g first, then f.
+

@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: this doesn't equal zero yet.
+
+2
+00:00:04,700 --> 00:00:09,600
+Solve x² = 3x + 10.
+
+3
+00:00:09,700 --> 00:00:16,200
+First, subtract 3x and 10 from both sides, so one side is zero.
+
+4
+00:00:16,300 --> 00:00:23,600
+Now find two numbers that multiply to −10 and add to −3: −5 and 2.
+
+5
+00:00:23,700 --> 00:00:29,000
+The brackets are (x − 5)(x + 2).
+
+6
+00:00:29,100 --> 00:00:34,600
+So x = 5, or x = −2.
+
+7
+00:00:34,700 --> 00:00:40,200
+Check on the graph: it crosses at −2 and 5.
+
+8
+00:00:40,300 --> 00:00:45,600
+Examiner tip: never factorise before one side is zero.
+
+9
+00:00:45,700 --> 00:00:50,000
+Otherwise the zero rule doesn't apply.
+

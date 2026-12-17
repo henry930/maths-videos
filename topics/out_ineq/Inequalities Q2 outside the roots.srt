@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:04,800
+Now a greater-than sign, which gives two regions.
+
+2
+00:00:04,900 --> 00:00:10,200
+Solve x² − 4x − 5 > 0.
+
+3
+00:00:10,300 --> 00:00:18,131
+Solve the equation: (x − 5)(x + 1) = 0.
+
+4
+00:00:18,231 --> 00:00:23,131
+The critical values are −1 and 5.
+
+5
+00:00:23,231 --> 00:00:28,531
+Sketch a U-shape through −1 and 5.
+
+6
+00:00:28,631 --> 00:00:35,531
+Greater than 0 means above the axis: the two outer parts.
+
+7
+00:00:35,631 --> 00:00:41,731
+So x < −1, or x > 5. Two separate inequalities.
+
+8
+00:00:41,831 --> 00:00:48,131
+On the graph, the curve is above the axis outside −1 and 5.
+
+9
+00:00:48,231 --> 00:00:53,531
+Examiner tip: outside means two separate inequalities.
+
+10
+00:00:53,631 --> 00:00:59,393
+Never write −1 > x > 5, it makes no sense.
+

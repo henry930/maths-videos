@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the unknown is on the bottom.
+
+2
+00:00:04,700 --> 00:00:11,000
+Opposite 7 cm, angle 40°. Find the adjacent side.
+
+3
+00:00:11,100 --> 00:00:16,600
+O and A: use tangent.
+
+4
+00:00:16,700 --> 00:00:23,000
+tan 40° = 7/x.
+
+5
+00:00:23,100 --> 00:00:30,000
+x is on the bottom, so x = 7 ÷ tan 40°.
+
+6
+00:00:30,100 --> 00:00:36,400
+That is 8.34 cm.
+
+7
+00:00:36,500 --> 00:00:42,000
+Examiner tip: unknown on the bottom, divide.
+

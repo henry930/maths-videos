@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:06,400
+Adding outside the bracket moves the graph up.
+
+2
+00:00:06,500 --> 00:00:12,800
+Adding inside the bracket moves it left.
+
+3
+00:00:12,900 --> 00:00:20,200
+A minus sign reflects: outside in the x-axis, inside in the y-axis.
+
+4
+00:00:20,300 --> 00:00:27,600
+A multiplier stretches: outside in y, inside squashes x.
+
+5
+00:00:27,700 --> 00:00:33,200
+Examiner tip: test with the turning point.
+

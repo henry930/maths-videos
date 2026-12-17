@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+To find the gradient at a point, draw a tangent.
+
+2
+00:00:06,500 --> 00:00:12,800
+Then divide the rise by the run.
+
+3
+00:00:12,900 --> 00:00:19,200
+To estimate area, split it into trapezia.
+
+4
+00:00:19,300 --> 00:00:25,600
+Each trapezium is half times a plus b, times the width.
+
+5
+00:00:25,700 --> 00:00:32,000
+Then add up all the strips.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: say what it means in context.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the equation of a circle.
+
+2
+00:00:04,700 --> 00:00:13,000
+Centre the origin, through 3, 4. Find the equation.
+
+3
+00:00:13,100 --> 00:00:19,400
+Substitute: r squared is 3 squared plus 4 squared.
+
+4
+00:00:19,500 --> 00:00:25,800
+That gives 25.
+
+5
+00:00:25,900 --> 00:00:31,200
+So x squared plus y squared is 25.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: you only need r squared.
+

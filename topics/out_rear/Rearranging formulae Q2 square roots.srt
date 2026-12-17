@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a square root.
+
+2
+00:00:04,700 --> 00:00:11,000
+Make r the subject of A equals pi r squared.
+
+3
+00:00:11,100 --> 00:00:17,400
+Divide both sides by pi.
+
+4
+00:00:17,500 --> 00:00:23,800
+Then take the square root.
+
+5
+00:00:23,900 --> 00:00:29,200
+So r is the square root of A over pi.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: divide first, then root.
+

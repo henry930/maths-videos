@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: one side isn't zero yet.
+
+2
+00:00:04,700 --> 00:00:09,600
+Solve x² + 2x > 15.
+
+3
+00:00:09,700 --> 00:00:16,200
+Subtract 15 from both sides, so we compare with zero.
+
+4
+00:00:16,300 --> 00:00:22,200
+Now solve the equation: (x + 5)(x − 3) = 0.
+
+5
+00:00:22,300 --> 00:00:27,200
+The critical values are −5 and 3.
+
+6
+00:00:27,300 --> 00:00:32,600
+Sketch a U-shape through −5 and 3.
+
+7
+00:00:32,700 --> 00:00:39,200
+Greater than 0 means above the axis: the outer parts.
+
+8
+00:00:39,300 --> 00:00:45,000
+So x < −5, or x > 3.
+
+9
+00:00:45,100 --> 00:00:51,400
+On the graph, the curve is above the axis outside −5 and 3.
+
+10
+00:00:51,500 --> 00:00:56,800
+Examiner tip: compare with 0 before you solve anything.
+
+11
+00:00:56,900 --> 00:01:01,000
+Then the sketch method always works.
+

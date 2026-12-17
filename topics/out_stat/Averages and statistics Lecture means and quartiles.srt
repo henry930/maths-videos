@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:07,400
+For a frequency table, multiply each value by its frequency.
+
+2
+00:00:07,500 --> 00:00:13,800
+For grouped data, use the midpoint of each class.
+
+3
+00:00:13,900 --> 00:00:20,200
+The interquartile range is Q3 minus Q1.
+
+4
+00:00:20,300 --> 00:00:27,600
+In a histogram, frequency density is frequency over class width.
+
+5
+00:00:27,700 --> 00:00:33,200
+Examiner tip: grouped means are only estimates.
+

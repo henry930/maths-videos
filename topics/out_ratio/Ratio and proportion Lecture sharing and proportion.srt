@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: ratio and proportion.
+
+2
+00:00:05,500 --> 00:00:11,800
+Share £120 in the ratio 3 to 5.
+
+3
+00:00:11,900 --> 00:00:18,200
+Find one part: 120 ÷ 8 = £15.
+
+4
+00:00:18,300 --> 00:00:25,200
+So the shares are 3 × 15 = £45, and 5 × 15 = £75.
+
+5
+00:00:25,300 --> 00:00:32,200
+In direct proportion, y = kx: both grow together.
+
+6
+00:00:32,300 --> 00:00:39,200
+In inverse proportion, y = k over x: one grows as the other shrinks.
+
+7
+00:00:39,300 --> 00:00:44,800
+Examiner tip: check the shares add to the total.
+

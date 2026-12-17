@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:05,400
+Today: percentages with multipliers.
+
+2
+00:00:05,500 --> 00:00:12,400
+To increase by 15%, multiply by 1.15: 80 × 1.15 = £92.
+
+3
+00:00:12,500 --> 00:00:18,800
+To decrease by 20%, multiply by 0.8.
+
+4
+00:00:18,900 --> 00:00:26,200
+For a reverse percentage, divide by the multiplier.
+
+5
+00:00:26,300 --> 00:00:32,200
+After a 20% rise the price is £60: £60 ÷ 1.2 = £50.
+
+6
+00:00:32,300 --> 00:00:39,200
+For repeated change, use a power: £200 at 5% for 3 years.
+
+7
+00:00:39,300 --> 00:00:46,200
+200 × 1.05^3 = £231.53, to the nearest penny.
+
+8
+00:00:46,300 --> 00:00:51,800
+Examiner tip: reverse percentages, divide.
+

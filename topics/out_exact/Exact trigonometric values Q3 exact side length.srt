@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an exact side length.
+
+2
+00:00:04,700 --> 00:00:13,000
+Hypotenuse 10, angle 30. Find the side opposite 30 degrees.
+
+3
+00:00:13,100 --> 00:00:19,400
+Use sine: sin 30 is opposite over 10.
+
+4
+00:00:19,500 --> 00:00:25,800
+Sine 30 is one half.
+
+5
+00:00:25,900 --> 00:00:31,200
+So the opposite side is 5 centimetres.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: use the exact value.
+

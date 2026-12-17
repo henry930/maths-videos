@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, using an iterative formula.
+
+2
+00:00:04,700 --> 00:00:13,000
+x n plus 1 is 2 plus 1 over x n, starting at 2. Find x1 and x2.
+
+3
+00:00:13,100 --> 00:00:19,400
+x1 is 2 plus a half, which is 2.5.
+
+4
+00:00:19,500 --> 00:00:25,800
+x2 is 2 plus 1 over 2.5, which is 2.4.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: feed each answer back in.
+

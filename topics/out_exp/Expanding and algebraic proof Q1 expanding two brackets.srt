@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, expanding two brackets.
+
+2
+00:00:04,700 --> 00:00:11,000
+Expand and simplify x plus 3 times x minus 5.
+
+3
+00:00:11,100 --> 00:00:17,400
+Multiply every term: x squared, minus 5 x, plus 3 x, minus 15.
+
+4
+00:00:17,500 --> 00:00:22,800
+Collect like terms: x squared minus 2 x minus 15.
+
+5
+00:00:22,900 --> 00:00:28,400
+Examiner tip: watch the signs.
+

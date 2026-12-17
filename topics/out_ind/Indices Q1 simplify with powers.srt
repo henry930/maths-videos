@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Let's simplify an expression with powers.
+
+2
+00:00:04,700 --> 00:00:11,000
+Simplify (2x^3)^4 ÷ 8x^5.
+
+3
+00:00:11,100 --> 00:00:18,931
+The power 4 applies to everything: 2^4 = 16, and x^3 to the 4 is x^12.
+
+4
+00:00:19,031 --> 00:00:24,531
+Now divide by 8x^5.
+
+5
+00:00:24,631 --> 00:00:30,931
+Subtract the powers: x^12 ÷ x^5 = x^7.
+
+6
+00:00:31,031 --> 00:00:36,331
+So the answer is 2x^7.
+
+7
+00:00:36,431 --> 00:00:41,731
+Check with x = 1: 16 ÷ 8 = 2.
+
+8
+00:00:41,831 --> 00:00:47,331
+Examiner tip: raise the number to the power too.
+

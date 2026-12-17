@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now multiplying mixed numbers.
+
+2
+00:00:04,700 --> 00:00:12,000
+Work out 2 and a third times 1 and a half.
+
+3
+00:00:12,100 --> 00:00:18,400
+Improper fractions: 7 over 3 and 3 over 2.
+
+4
+00:00:18,500 --> 00:00:24,800
+Multiply across: 21 over 6, which is 7 over 2.
+
+5
+00:00:24,900 --> 00:00:30,200
+That is 3 and a half.
+
+6
+00:00:30,300 --> 00:00:35,800
+Examiner tip: cancel first.
+

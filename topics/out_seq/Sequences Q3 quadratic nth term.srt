@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a quadratic sequence.
+
+2
+00:00:04,700 --> 00:00:11,000
+Find the nth term of 3, 9, 19, 33.
+
+3
+00:00:11,100 --> 00:00:17,400
+First differences: 6, 10, 14.
+
+4
+00:00:17,500 --> 00:00:24,400
+Second difference is 4, so a = 4 ÷ 2 = 2.
+
+5
+00:00:24,500 --> 00:00:31,800
+Subtract 2n^2: that's 2, 8, 18, 32. What is left is 1, 1, 1, 1.
+
+6
+00:00:31,900 --> 00:00:37,200
+So the nth term is 2n^2 + 1.
+
+7
+00:00:37,300 --> 00:00:42,800
+Examiner tip: subtract an^2 first.
+

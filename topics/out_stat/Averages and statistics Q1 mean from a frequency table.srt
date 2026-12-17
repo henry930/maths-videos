@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a mean from a frequency table.
+
+2
+00:00:04,700 --> 00:00:13,000
+Scores 1 to 4 with frequencies 3, 5, 8, 4. Find the mean.
+
+3
+00:00:13,100 --> 00:00:19,400
+Total frequency: 3 + 5 + 8 + 4 = 20.
+
+4
+00:00:19,500 --> 00:00:25,800
+Multiply and add: 3 + 10 + 24 + 16 = 53.
+
+5
+00:00:25,900 --> 00:00:31,200
+53 over 20 is 2.65.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: divide by the total frequency.
+

@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last one: finding the rule from two terms.
+
+2
+00:00:04,700 --> 00:00:12,000
+The 4th term is 17 and the 9th term is 42. Find the nth term.
+
+3
+00:00:12,100 --> 00:00:19,000
+From term 4 to term 9 is 5 steps, and the change is 25.
+
+4
+00:00:19,100 --> 00:00:25,400
+So the difference is 25 ÷ 5 = 5, giving 5n.
+
+5
+00:00:25,500 --> 00:00:32,400
+For the 4th term: 5 × 4 = 20, and 17 − 20 = −3.
+
+6
+00:00:32,500 --> 00:00:37,800
+So the nth term is 5n − 3.
+
+7
+00:00:37,900 --> 00:00:44,000
+Check the 9th term: 5 × 9 − 3 = 42.
+
+8
+00:00:44,100 --> 00:00:49,600
+Examiner tip: check with both given terms.
+

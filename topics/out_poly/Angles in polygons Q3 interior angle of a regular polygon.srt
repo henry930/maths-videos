@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an interior angle.
+
+2
+00:00:04,700 --> 00:00:11,000
+Find one interior angle of a regular octagon.
+
+3
+00:00:11,100 --> 00:00:17,400
+Exterior angle: 360 over 8 is 45.
+
+4
+00:00:17,500 --> 00:00:23,800
+Interior is 180 minus 45.
+
+5
+00:00:23,900 --> 00:00:29,200
+So each interior angle is 135 degrees.
+
+6
+00:00:29,300 --> 00:00:34,800
+Examiner tip: check with the interior sum.
+

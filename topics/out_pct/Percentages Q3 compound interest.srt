@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now compound interest.
+
+2
+00:00:04,700 --> 00:00:12,000
+£5000 at 3% compound interest for 4 years. Find the interest.
+
+3
+00:00:12,100 --> 00:00:18,400
+Each year multiplies by 1.03.
+
+4
+00:00:18,500 --> 00:00:24,800
+For 4 years, raise 1.03 to the power 4.
+
+5
+00:00:24,900 --> 00:00:31,200
+That gives £5627.54, to the nearest penny.
+
+6
+00:00:31,300 --> 00:00:38,200
+Interest is the total minus the £5000: £627.54.
+
+7
+00:00:38,300 --> 00:00:43,800
+Examiner tip: the question asks for the interest.
+

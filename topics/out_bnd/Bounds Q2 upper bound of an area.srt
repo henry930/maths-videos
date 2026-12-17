@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the upper bound of an area.
+
+2
+00:00:04,700 --> 00:00:13,000
+A rectangle is 8 by 5, each to the nearest centimetre.
+
+3
+00:00:13,100 --> 00:00:19,400
+The upper bounds are 8.5 and 5.5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Multiply them.
+
+5
+00:00:25,900 --> 00:00:31,200
+The upper bound is 46.75 square centimetres.
+
+6
+00:00:31,300 --> 00:00:36,800
+Examiner tip: both upper bounds for a product.
+
