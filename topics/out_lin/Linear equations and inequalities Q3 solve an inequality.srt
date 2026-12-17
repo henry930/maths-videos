@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now an inequality.
+
+2
+00:00:04,700 --> 00:00:13,000
+Solve 4 x minus 3 is less than 2 x plus 9.
+
+3
+00:00:13,100 --> 00:00:19,400
+Collect terms: 2 x is less than 12.
+
+4
+00:00:19,500 --> 00:00:25,800
+So x is less than 6.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: keep the inequality sign the same way.
+

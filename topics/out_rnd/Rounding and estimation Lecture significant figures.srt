@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Decimal places count digits after the point.
+
+2
+00:00:06,500 --> 00:00:12,800
+Significant figures start at the first non-zero digit.
+
+3
+00:00:12,900 --> 00:00:19,200
+If the next digit is 5 or more, round up.
+
+4
+00:00:19,300 --> 00:00:25,600
+To estimate, round each number to 1 significant figure.
+
+5
+00:00:25,700 --> 00:00:32,000
+Rounding both up gives an over-estimate.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Check by estimating first.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, with algebra.
+
+2
+00:00:04,700 --> 00:00:13,000
+Angles 2 x, 3 x plus 10, x plus 20. Find x and the largest.
+
+3
+00:00:13,100 --> 00:00:19,400
+Add them and set equal to 180.
+
+4
+00:00:19,500 --> 00:00:25,800
+6 x plus 30 equals 180, so x is 25.
+
+5
+00:00:25,900 --> 00:00:32,200
+The largest is 3 x plus 10, which is 85 degrees.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: check your three angles add to 180°.
+

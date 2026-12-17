@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, speed.
+
+2
+00:00:04,700 --> 00:00:13,000
+Convert 12 metres per second to kilometres per hour.
+
+3
+00:00:13,100 --> 00:00:19,400
+Multiply by 3600 seconds per hour.
+
+4
+00:00:19,500 --> 00:00:25,800
+Then divide by 1000: 43.2 kilometres per hour.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: convert time and distance separately.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Alternate angles are equal.
+
+2
+00:00:06,500 --> 00:00:12,800
+Corresponding angles are equal.
+
+3
+00:00:12,900 --> 00:00:19,200
+Co-interior angles add to 180 degrees.
+
+4
+00:00:19,300 --> 00:00:25,600
+Angles in a triangle add to 180 degrees.
+
+5
+00:00:25,700 --> 00:00:32,000
+An exterior angle equals the sum of the two opposite interior angles.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Write the angle rule beside each answer.
+

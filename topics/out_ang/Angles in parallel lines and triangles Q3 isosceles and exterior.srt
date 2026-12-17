@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, isosceles.
+
+2
+00:00:04,700 --> 00:00:13,000
+Isosceles, apex 40. Find a base angle and the exterior angle.
+
+3
+00:00:13,100 --> 00:00:19,400
+Base angles: 140 divided by 2 is 70.
+
+4
+00:00:19,500 --> 00:00:25,800
+The exterior angle is on a straight line with 70.
+
+5
+00:00:25,900 --> 00:00:32,200
+180 minus 70 is 110 degrees.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: isosceles means two equal base angles.
+

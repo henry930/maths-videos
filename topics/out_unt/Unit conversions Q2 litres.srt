@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now litres.
+
+2
+00:00:04,700 --> 00:00:13,000
+A 50 by 40 by 30 centimetre tank. How many litres?
+
+3
+00:00:13,100 --> 00:00:19,400
+Volume is 60 000 cubic centimetres.
+
+4
+00:00:19,500 --> 00:00:25,800
+One litre is 1000 cubic centimetres.
+
+5
+00:00:25,900 --> 00:00:32,200
+So the tank holds 60 litres.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: learn that 1 litre is 1000 cm^3.
+

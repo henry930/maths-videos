@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a double inequality.
+
+2
+00:00:04,700 --> 00:00:13,000
+List the integers with minus 3 less than 2 x plus 1, at most 9.
+
+3
+00:00:13,100 --> 00:00:19,400
+Subtract 1 from all three parts.
+
+4
+00:00:19,500 --> 00:00:25,800
+Divide by 2: x between minus 2 and 4.
+
+5
+00:00:25,900 --> 00:00:32,200
+Integers: minus 1, 0, 1, 2, 3, 4.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: check whether each end is included.
+

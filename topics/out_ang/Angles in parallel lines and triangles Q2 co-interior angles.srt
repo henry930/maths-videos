@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now co-interior angles.
+
+2
+00:00:04,700 --> 00:00:13,000
+A co-interior angle is 110 degrees. Find the other.
+
+3
+00:00:13,100 --> 00:00:19,400
+Co-interior angles add to 180 degrees.
+
+4
+00:00:19,500 --> 00:00:25,800
+180 minus 110 is 70 degrees.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: co-interior angles are not equal.
+

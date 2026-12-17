@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Next, with a square.
+
+2
+00:00:04,700 --> 00:00:13,000
+Estimate 19.8 times 3.1 squared, over 0.51.
+
+3
+00:00:13,100 --> 00:00:19,400
+Round to 20, 3 and 0.5.
+
+4
+00:00:19,500 --> 00:00:25,800
+3 squared is 9; 20 times 9 is 180.
+
+5
+00:00:25,900 --> 00:00:32,200
+180 divided by 0.5 is 360.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: square the rounded value, not the original.
+

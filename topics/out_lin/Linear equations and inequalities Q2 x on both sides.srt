@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now x on both sides.
+
+2
+00:00:04,700 --> 00:00:13,000
+Solve 5 x minus 7 equals 2 x plus 11.
+
+3
+00:00:13,100 --> 00:00:19,400
+Collect terms: 3 x equals 18.
+
+4
+00:00:19,500 --> 00:00:25,800
+So x equals 6.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: do the same to both sides.
+
