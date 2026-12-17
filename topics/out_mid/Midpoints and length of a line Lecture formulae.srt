@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+The midpoint is the average of the coordinates.
+
+2
+00:00:06,500 --> 00:00:12,800
+The length uses Pythagoras.
+
+3
+00:00:12,900 --> 00:00:19,200
+Square the two differences and add.
+
+4
+00:00:19,300 --> 00:00:25,600
+Double the midpoint to find a missing end.
+
+5
+00:00:25,700 --> 00:00:32,000
+A perpendicular bisector passes through the midpoint.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Midpoint: add and halve.
+

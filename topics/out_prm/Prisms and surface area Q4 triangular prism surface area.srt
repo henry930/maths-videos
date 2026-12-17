@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a triangular prism.
+
+2
+00:00:04,700 --> 00:00:13,000
+A 3, 4, 5 triangle prism of length 10. Find the surface area.
+
+3
+00:00:13,100 --> 00:00:19,400
+The two triangular ends give 12.
+
+4
+00:00:19,500 --> 00:00:25,800
+The three rectangles give perimeter 12 times 10, which is 120.
+
+5
+00:00:25,900 --> 00:00:32,200
+Add them.
+
+6
+00:00:32,300 --> 00:00:38,600
+The surface area is 132 square centimetres.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: rectangles: perimeter times length.
+

@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a parallelogram.
+
+2
+00:00:04,700 --> 00:00:13,000
+Base 8, slant side 6, height 5.5. Find the area.
+
+3
+00:00:13,100 --> 00:00:19,400
+Use the perpendicular height, not the slant side.
+
+4
+00:00:19,500 --> 00:00:25,800
+8 times 5.5 is 44 square centimetres.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: ignore the slant side of 6.
+

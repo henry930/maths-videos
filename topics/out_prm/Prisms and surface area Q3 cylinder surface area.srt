@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a cylinder.
+
+2
+00:00:04,700 --> 00:00:13,000
+A cylinder with radius 3 and height 7. Find its total surface area.
+
+3
+00:00:13,100 --> 00:00:19,400
+The two circles give 18 pi.
+
+4
+00:00:19,500 --> 00:00:25,800
+The curved face gives 42 pi.
+
+5
+00:00:25,900 --> 00:00:32,200
+Together, 60 pi, or 188.5.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: include both circular ends.
+

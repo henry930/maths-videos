@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, prism volume.
+
+2
+00:00:04,700 --> 00:00:13,000
+A triangular prism, base 6, height 4, length 10. Find the volume.
+
+3
+00:00:13,100 --> 00:00:19,400
+The triangle area is 12.
+
+4
+00:00:19,500 --> 00:00:25,800
+Times the length 10.
+
+5
+00:00:25,900 --> 00:00:32,200
+The volume is 120 cubic centimetres.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: use the triangle height, not the slant.
+

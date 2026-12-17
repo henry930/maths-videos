@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a missing side.
+
+2
+00:00:04,700 --> 00:00:13,000
+A trapezium has area 60, height 6, one side 7. Find the other side.
+
+3
+00:00:13,100 --> 00:00:19,400
+Half of 6 is 3, so 60 equals 3 times 7 plus b.
+
+4
+00:00:19,500 --> 00:00:25,800
+Divide by 3 to get 20.
+
+5
+00:00:25,900 --> 00:00:32,200
+Subtract 7.
+
+6
+00:00:32,300 --> 00:00:38,600
+The other side is 13.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: check: 1/2 × 20 × 6 = 60.
+

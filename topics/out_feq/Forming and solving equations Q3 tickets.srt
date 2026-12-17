@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now tickets.
+
+2
+00:00:04,700 --> 00:00:13,000
+Adults 7 pounds, children 4 pounds, 5 tickets for 23 pounds.
+
+3
+00:00:13,100 --> 00:00:19,400
+Let a be adult tickets, so children are 5 minus a.
+
+4
+00:00:19,500 --> 00:00:25,800
+That gives 3a plus 20 equals 23.
+
+5
+00:00:25,900 --> 00:00:32,200
+So there is 1 adult ticket.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: check: 7 + 16 = 23.
+

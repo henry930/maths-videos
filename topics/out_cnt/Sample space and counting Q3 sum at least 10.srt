@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now at least 10.
+
+2
+00:00:04,700 --> 00:00:13,000
+Two dice. Find the probability the total is 10 or more.
+
+3
+00:00:13,100 --> 00:00:19,400
+Totals of 10, 11 and 12.
+
+4
+00:00:19,500 --> 00:00:25,800
+Three plus two plus one is 6 outcomes.
+
+5
+00:00:25,900 --> 00:00:32,200
+Six over 36 is one sixth.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: 10 or more includes 10, 11 and 12.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now the length.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the length of the line from 2, 1 to 8, 9.
+
+3
+00:00:13,100 --> 00:00:19,400
+The differences are 6 and 8.
+
+4
+00:00:19,500 --> 00:00:25,800
+Six squared plus eight squared is 100.
+
+5
+00:00:25,900 --> 00:00:32,200
+So the length is 10.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: subtract in the same order each time.
+

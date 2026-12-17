@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a missing height.
+
+2
+00:00:04,700 --> 00:00:13,000
+A triangle has area 30 and base 12. Find its height.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write 30 equals a half times 12 times h.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 30 equals 6h.
+
+5
+00:00:25,900 --> 00:00:32,200
+So the height is 5.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: check: 1/2 × 12 × 5 = 30.
+

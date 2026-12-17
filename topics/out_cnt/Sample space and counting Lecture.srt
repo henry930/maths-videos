@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+A sample space lists every outcome.
+
+2
+00:00:06,500 --> 00:00:12,800
+Probability is favourable over total.
+
+3
+00:00:12,900 --> 00:00:19,200
+Two dice have 36 outcomes.
+
+4
+00:00:19,300 --> 00:00:25,600
+The product rule multiplies the choices.
+
+5
+00:00:25,700 --> 00:00:32,000
+A table helps you miss nothing.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Count carefully, use a table.
+

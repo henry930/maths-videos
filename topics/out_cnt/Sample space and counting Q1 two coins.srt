@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, two coins.
+
+2
+00:00:04,700 --> 00:00:13,000
+Two coins are flipped. Find the probability of two heads.
+
+3
+00:00:13,100 --> 00:00:19,400
+There are four equally likely outcomes.
+
+4
+00:00:19,500 --> 00:00:25,800
+Only one is two heads, so the probability is one quarter.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: HT and TH are different outcomes.
+

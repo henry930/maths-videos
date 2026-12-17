@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now two dice.
+
+2
+00:00:04,700 --> 00:00:13,000
+Two dice are rolled. Find the probability of a total of 7.
+
+3
+00:00:13,100 --> 00:00:19,400
+There are 36 outcomes.
+
+4
+00:00:19,500 --> 00:00:25,800
+Six of them add to 7.
+
+5
+00:00:25,900 --> 00:00:32,200
+So the probability is 6 over 36, which is one sixth.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: count both orders: 1+6 and 6+1.
+

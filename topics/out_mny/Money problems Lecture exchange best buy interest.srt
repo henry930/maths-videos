@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+To change currency, multiply or divide by the rate.
+
+2
+00:00:06,500 --> 00:00:12,800
+For a best buy, find the price per gram.
+
+3
+00:00:12,900 --> 00:00:19,200
+Simple interest is P times r times t.
+
+4
+00:00:19,300 --> 00:00:25,600
+Always compare like with like.
+
+5
+00:00:25,700 --> 00:00:32,000
+Round money to two decimal places.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Compare the unit price.
+

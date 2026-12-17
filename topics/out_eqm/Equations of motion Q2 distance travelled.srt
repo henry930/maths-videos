@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now distance.
+
+2
+00:00:04,700 --> 00:00:13,000
+u is 2, a is 4, t is 3. Find s.
+
+3
+00:00:13,100 --> 00:00:19,400
+Use s equals u t plus a half a t squared.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 2 times 3 plus a half times 4 times 9.
+
+5
+00:00:25,900 --> 00:00:32,200
+Six plus 18 is 24 metres.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: square t before multiplying.
+

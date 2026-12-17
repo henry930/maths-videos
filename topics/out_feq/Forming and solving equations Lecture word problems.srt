@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+Let x be the unknown number.
+
+2
+00:00:06,500 --> 00:00:12,800
+Write everything else using x.
+
+3
+00:00:12,900 --> 00:00:19,200
+Form an equation from the facts.
+
+4
+00:00:19,300 --> 00:00:25,600
+Solve it and answer the question asked.
+
+5
+00:00:25,700 --> 00:00:32,000
+Check the answer fits the story.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Always say what x stands for.
+

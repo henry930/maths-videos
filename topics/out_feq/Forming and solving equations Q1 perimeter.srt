@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a perimeter.
+
+2
+00:00:04,700 --> 00:00:13,000
+A rectangle with sides 2x plus 1 and x plus 4 has perimeter 34. Find x.
+
+3
+00:00:13,100 --> 00:00:19,400
+Perimeter is twice the sum of the sides.
+
+4
+00:00:19,500 --> 00:00:25,800
+That gives 6x plus 10 equals 34.
+
+5
+00:00:25,900 --> 00:00:32,200
+So x is 4.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: check: sides 9 and 8 give 34.
+

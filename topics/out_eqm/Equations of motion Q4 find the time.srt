@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, find the time.
+
+2
+00:00:04,700 --> 00:00:13,000
+From 8 to 20 at acceleration 3. Find t.
+
+3
+00:00:13,100 --> 00:00:19,400
+Write 20 equals 8 plus 3 t.
+
+4
+00:00:19,500 --> 00:00:25,800
+So 3 t is 12.
+
+5
+00:00:25,900 --> 00:00:32,200
+And t is 4 seconds.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: rearrange after substituting.
+

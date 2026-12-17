@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:06,400
+v equals u plus a t.
+
+2
+00:00:06,500 --> 00:00:12,800
+s equals u t plus a half a t squared.
+
+3
+00:00:12,900 --> 00:00:19,200
+v squared equals u squared plus two a s.
+
+4
+00:00:19,300 --> 00:00:25,600
+List the letters you know and the one you need.
+
+5
+00:00:25,700 --> 00:00:32,000
+Keep the units in metres and seconds.
+
+6
+00:00:32,100 --> 00:00:37,600
+Examiner tip: Write down what you know first.
+

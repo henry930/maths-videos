@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, the product rule.
+
+2
+00:00:04,700 --> 00:00:13,000
+3 shirts, 4 trousers, 2 hats. How many outfits?
+
+3
+00:00:13,100 --> 00:00:19,400
+Multiply the number of choices.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 24 outfits.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: multiply the choices, do not add.
+

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Last, a perpendicular bisector.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the perpendicular bisector of 2, 1 and 6, 5.
+
+3
+00:00:13,100 --> 00:00:19,400
+The midpoint is 4, 3.
+
+4
+00:00:19,500 --> 00:00:25,800
+The gradient of AB is 1, so the perpendicular is minus 1.
+
+5
+00:00:25,900 --> 00:00:32,200
+Use y minus 3 equals minus 1 times x minus 4.
+
+6
+00:00:32,300 --> 00:00:38,600
+That gives y equals minus x plus 7.
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: the bisector goes through the midpoint.
+

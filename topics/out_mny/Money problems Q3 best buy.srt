@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,600
+Now a best buy.
+
+2
+00:00:04,700 --> 00:00:13,000
+500 grams for 1 pound 60, or 750 grams for 2 pounds 28. Which is better?
+
+3
+00:00:13,100 --> 00:00:19,400
+The small pack costs 0.32 pence per gram.
+
+4
+00:00:19,500 --> 00:00:25,800
+The large pack costs 0.304 pence per gram.
+
+5
+00:00:25,900 --> 00:00:32,200
+So the 750 gram pack is the better buy.
+
+6
+00:00:32,300 --> 00:00:37,800
+Examiner tip: state which one, with the figures.
+

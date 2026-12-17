@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, the midpoint.
+
+2
+00:00:04,700 --> 00:00:13,000
+Find the midpoint of 2, 3 and 8, 11.
+
+3
+00:00:13,100 --> 00:00:19,400
+Half of 2 plus 8 is 5.
+
+4
+00:00:19,500 --> 00:00:25,800
+Half of 3 plus 11 is 7, so the midpoint is 5, 7.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: write the answer as a point.
+

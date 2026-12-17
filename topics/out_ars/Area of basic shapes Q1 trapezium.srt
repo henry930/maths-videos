@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,600
+First, a trapezium.
+
+2
+00:00:04,700 --> 00:00:13,000
+Parallel sides 5 and 9, height 4. Find the area.
+
+3
+00:00:13,100 --> 00:00:19,400
+Half of 5 plus 9, times 4.
+
+4
+00:00:19,500 --> 00:00:25,800
+That is 28 square centimetres.
+
+5
+00:00:25,900 --> 00:00:31,400
+Examiner tip: add the parallel sides first.
+
