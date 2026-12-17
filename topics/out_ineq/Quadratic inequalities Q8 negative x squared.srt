@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 8.
+
+2
+00:00:04,700 --> 00:00:13,000
+Read the question.
+
+3
+00:00:13,100 --> 00:00:19,400
+Multiply by −1 and reverse the sign: x^2 + x − 6 ≤ 0
+
+4
+00:00:19,500 --> 00:00:25,800
+(x + 3)(x − 2) ≤ 0
+
+5
+00:00:25,900 --> 00:00:32,200
+Roots −3 and 2; U-shape below 0 between them
+
+6
+00:00:32,300 --> 00:00:38,600
+−3 ≤ x ≤ 2
+
+7
+00:00:38,700 --> 00:00:44,200
+Examiner tip: reverse the inequality when multiplying by −1.
+

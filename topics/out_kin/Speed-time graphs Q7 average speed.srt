@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 7.
+
+2
+00:00:04,700 --> 00:00:14,600
+Read the question.
+
+3
+00:00:14,700 --> 00:00:21,000
+Trapezium: parallel sides 10 and 20, height 20
+
+4
+00:00:21,100 --> 00:00:27,400
+Distance = ½ × (10 + 20) × 20 = 300 m
+
+5
+00:00:27,500 --> 00:00:33,800
+Total time = 20 s
+
+6
+00:00:33,900 --> 00:00:40,200
+Average speed = 300 ÷ 20 = 15 m/s
+
+7
+00:00:40,300 --> 00:00:45,800
+Examiner tip: average speed = total distance ÷ total time.
+
