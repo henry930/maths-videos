@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,600
+Question 8.
+
+2
+00:00:04,700 --> 00:00:13,566
+Read the question.
+
+3
+00:00:13,666 --> 00:00:19,966
+OM = 1/2 a  and  ON = 1/2 b
+
+4
+00:00:20,066 --> 00:00:26,366
+MN = −OM + ON = 1/2 b − 1/2 a
+
+5
+00:00:26,466 --> 00:00:32,917
+AB = b − a,  so MN = 1/2(b − a) = 1/2 AB
+
+6
+00:00:33,017 --> 00:00:39,317
+Multiple of AB, so MN is parallel to AB
+
+7
+00:00:39,417 --> 00:00:44,917
+Examiner tip: say why the vectors are parallel.
+
